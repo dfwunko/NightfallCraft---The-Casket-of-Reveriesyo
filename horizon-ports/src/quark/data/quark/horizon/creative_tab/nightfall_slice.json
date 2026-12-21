@@ -1,0 +1,9 @@
+{
+  "title": "Quark — Nightfall Horizon Slice",
+  "icon": "quark:blue_corundum",
+  "items": [
+    "quark:blue_corundum",
+    "quark:polished_shale",
+    "quark:raw_iron_bricks"
+  ]
+}

@@ -1,0 +1,10 @@
+id = "biomeswevegone"
+name = "Oh The Biomes We've Gone — Nightfall Horizon Slice"
+version = "0.1.0"
+description = "NightfallCraft API 0.2 compatibility slice; three vanilla-template stand-ins."
+authors = ["NightfallCraft Horizon port"]
+credits = "Identities selected from Oh The Biomes We've Gone 1.7.5. This is a vanilla-template placeholder slice, not the original BYG assets, biome generation, or Java behavior."
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]

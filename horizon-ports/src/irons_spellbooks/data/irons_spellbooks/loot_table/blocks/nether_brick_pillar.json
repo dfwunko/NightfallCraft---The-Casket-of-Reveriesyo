@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "irons_spellbooks:nether_brick_pillar"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "irons_spellbooks:blocks/nether_brick_pillar"
+}

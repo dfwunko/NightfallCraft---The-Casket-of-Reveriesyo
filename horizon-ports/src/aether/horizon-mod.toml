@@ -1,0 +1,10 @@
+id = "aether"
+name = "The Aether — Nightfall Horizon Slice"
+version = "0.1.0"
+description = "NightfallCraft API 0.2 compatibility slice; three vanilla-template stand-ins."
+authors = ["NightfallCraft Horizon port"]
+credits = "Identities selected from The Aether 1.5.2. This is a vanilla-template placeholder slice, not Aether's original assets, dimension, mobs, recipes, or Java behavior."
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]

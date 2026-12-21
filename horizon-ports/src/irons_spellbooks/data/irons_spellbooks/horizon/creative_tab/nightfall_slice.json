@@ -1,0 +1,9 @@
+{
+  "title": "Iron's Spells 'n Spellbooks — Nightfall Horizon Slice",
+  "icon": "irons_spellbooks:arcane_debris",
+  "items": [
+    "irons_spellbooks:arcane_debris",
+    "irons_spellbooks:grimy_tiles",
+    "irons_spellbooks:nether_brick_pillar"
+  ]
+}

@@ -1,0 +1,10 @@
+id = "cataclysm"
+name = "L_Ender's Cataclysm — Nightfall Horizon Slice"
+version = "0.1.0"
+description = "NightfallCraft API 0.2 compatibility slice; three vanilla-template stand-ins."
+authors = ["NightfallCraft Horizon port"]
+credits = "Identities selected from L_Ender's Cataclysm 3.27. This is a vanilla-template placeholder slice, not Cataclysm's original assets, bosses, equipment, loot, or Java behavior."
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]

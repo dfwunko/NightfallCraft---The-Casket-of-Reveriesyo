@@ -1,0 +1,7422 @@
+[
+ {
+  "file": "0Pack2Reload-Forge-1.20.1-1.0.1.jar",
+  "size": 8537,
+  "modId": "opack2reload",
+  "version": "${file.jarVersion}",
+  "displayName": "0Pack2Reload",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [],
+  "counts": {
+   "classes": 6,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 18,
+  "error": null
+ },
+ {
+  "file": "ATi Structures Default V1.4.2 (1.20+).jar",
+  "size": 3149756,
+  "modId": "atistructures",
+  "version": "1.4.0",
+  "displayName": "atistructures",
+  "license": "All Rights Reserved",
+  "mc": ">=1.20",
+  "loader": "fabric",
+  "deps": [
+   {
+    "id": "atistructures"
+   },
+   {
+    "id": "atistructures"
+   },
+   {
+    "id": "atistructures"
+   },
+   {
+    "id": "atistructures"
+   },
+   {
+    "id": "atistructures"
+   },
+   {
+    "id": "fabricloader",
+    "range": ">=0.12.7"
+   },
+   {
+    "id": "fabric-api-base",
+    "range": "*"
+   }
+  ],
+  "counts": {
+   "classes": 1,
+   "assets_other": 2,
+   "lang": 28,
+   "data_other": 2,
+   "png_files": 1,
+   "loot_tables": 23,
+   "data_other:structures": 77,
+   "tags": 58,
+   "worldgen": 124
+  },
+  "namespaces_data": [
+   "ati_structures"
+  ],
+  "namespaces_assets": [
+   "atistructures"
+  ],
+  "total_entries": 325,
+  "error": null
+ },
+ {
+  "file": "ApothicAttributes-1.20.1-1.3.7.jar",
+  "size": 227511,
+  "modId": "attributeslib",
+  "version": "1.3.7",
+  "displayName": "Apothic Attributes",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "attributeslib"
+   },
+   {
+    "id": "attributeslib"
+   }
+  ],
+  "counts": {
+   "mixin_json": 2,
+   "assets_other": 3,
+   "lang": 9,
+   "particles": 2,
+   "sounds": 2,
+   "textures": 13,
+   "data_other": 4,
+   "damage_types": 6,
+   "tags": 7,
+   "classes": 112
+  },
+  "namespaces_data": [
+   "attributeslib",
+   "forge",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "attributeslib"
+  ],
+  "total_entries": 184,
+  "error": null
+ },
+ {
+  "file": "Ash Of Sin-Custom Anti Seat Entity-1.20.1-1.0.1.jar",
+  "size": 63730,
+  "modId": "ash_of_sin_custom_anti_seat_entity",
+  "version": "1.0.1",
+  "displayName": "Ash Of Sin: Custom Anti Seat Entity",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "ash_of_sin_custom_anti_seat_entity"
+   },
+   {
+    "id": "ash_of_sin_custom_anti_seat_entity"
+   }
+  ],
+  "counts": {
+   "classes": 3,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 14,
+  "error": null
+ },
+ {
+  "file": "Ash Of Sin-No More Invalid Statistic-1.20.1-1.0.0.jar",
+  "size": 66292,
+  "modId": "ash_of_sin_no_more_invalid_statistic",
+  "version": "1.0.0",
+  "displayName": "Ash Of Sin: No More Invalid Statistic",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "ash_of_sin_no_more_invalid_statistic"
+   },
+   {
+    "id": "ash_of_sin_no_more_invalid_statistic"
+   }
+  ],
+  "counts": {
+   "classes": 4,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 14,
+  "error": null
+ },
+ {
+  "file": "Ash Of Sin-No More Too Many Structures-1.20.1-1.0.11.jar",
+  "size": 89567,
+  "modId": "ash_of_sin_no_more_too_many_structures",
+  "version": "1.0.11",
+  "displayName": "Ash Of Sin: No More Too Many Structures",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "ash_of_sin_no_more_too_many_structures"
+   },
+   {
+    "id": "ash_of_sin_no_more_too_many_structures"
+   }
+  ],
+  "counts": {
+   "classes": 10,
+   "png_files": 1,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 24,
+  "error": null
+ },
+ {
+  "file": "AttributeFix-Forge-1.20.1-21.0.5.jar",
+  "size": 19499,
+  "modId": "attributefix",
+  "version": "21.0.5",
+  "displayName": "AttributeFix",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [],
+  "counts": {
+   "assets_other": 2,
+   "textures": 2,
+   "mixin_json": 1,
+   "classes": 9
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "attributefix"
+  ],
+  "total_entries": 27,
+  "error": null
+ },
+ {
+  "file": "BEB-Forge-1.20.1-6.0.0.jar",
+  "size": 1884205,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "beb"
+   },
+   {
+    "id": "beb"
+   }
+  ],
+  "counts": {
+   "png_files": 1,
+   "mixin_json": 2,
+   "assets_other": 104,
+   "textures": 989,
+   "models": 989,
+   "classes": 10
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "ad_astra_giselle_addon",
+   "additionaladditions",
+   "alexscaves",
+   "alexscaves_torpedoes",
+   "alexscavesexemplified",
+   "alexsmobs",
+   "allurement",
+   "apotheosis",
+   "apothic_enchanting",
+   "apothic_spawners",
+   "arphex",
+   "ars_additions",
+   "ars_elemental",
+   "ars_nouveau",
+   "azurelib",
+   "ba_bt",
+   "backpacked",
+   "betterarcheology",
+   "betterend",
+   "betternether",
+   "biomancy",
+   "biomemakeover",
+   "boh",
+   "celestisynth",
+   "charm",
+   "clutter",
+   "cofh_core",
+   "combat_roll",
+   "combatroll",
+   "create",
+   "create_sa",
+   "darkerdepths",
+   "death_knights",
+   "deep_aether",
+   "deeperdarker",
+   "draconicevolution",
+   "dungeons_arise",
+   "enchantments_plus",
+   "enderio",
+   "endofherobrine",
+   "ensorcellation",
+   "eternal_starlight",
+   "evilcraft",
+   "farmersdelight",
+   "finsandtails",
+   "forbidden_arcanus",
+   "frostiful",
+   "galosphere",
+   "gofish",
+   "golden_foods",
+   "hasteenchantment",
+   "hunters_return",
+   "hybrid-aquatic",
+   "jeg",
+   "jlme",
+   "kobolds",
+   "mace_backport",
+   "majruszsenchantments",
+   "malum",
+   "midnight",
+   "minecolonies",
+   "minecraft",
+   "miniutilities",
+   "more_bows_and_arrows",
+   "mynethersdelight",
+   "mysticalagriculture",
+   "mythic_charms",
+   "mythicbotany",
+   "naturesaura",
+   "netherdepthsupgrade",
+   "netherexp",
+   "nova_structures",
+   "opposing_force",
+   "piglinproliferation",
+   "quarryplus",
+   "railcraft",
+   "rediscovered",
+   "reliquary",
+   "somanyenchantments",
+   "soulbound",
+   "spawnersplus",
+   "species",
+   "spell_engine",
+   "spell_power",
+   "stalwart_dungeons",
+   "stellarity",
+   "supplementaries",
+   "terramity",
+   "the_bumblezone",
+   "the_deep_void",
+   "things",
+   "tombstone",
+   "too_many_bows",
+   "trials",
+   "twilightforest",
+   "undead_revamp2",
+   "undergarden",
+   "unusualfishmod",
+   "utilitix",
+   "vampirism",
+   "veinmining",
+   "yigd",
+   "yomaistyle"
+  ],
+  "total_entries": 2118,
+  "error": null
+ },
+ {
+  "file": "BOMD-Forge-1.20.1-1.1.2.jar",
+  "size": 1753623,
+  "modId": "bosses_of_mass_destruction",
+  "version": "1.1.2",
+  "displayName": "Bosses of Mass Destruction",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "bosses_of_mass_destruction"
+   },
+   {
+    "id": "bosses_of_mass_destruction"
+   },
+   {
+    "id": "bosses_of_mass_destruction"
+   },
+   {
+    "id": "bosses_of_mass_destruction"
+   },
+   {
+    "id": "bosses_of_mass_destruction"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "assets_other:animations": 7,
+   "blockstates": 13,
+   "assets_other:geo": 7,
+   "lang": 8,
+   "models": 47,
+   "particles": 30,
+   "sounds": 31,
+   "textures": 168,
+   "classes": 281,
+   "data_other": 4,
+   "data_other:advancements": 16,
+   "damage_types": 2,
+   "loot_tables": 13,
+   "recipes": 8,
+   "data_other:structures": 8,
+   "tags": 24,
+   "worldgen": 19,
+   "png_files": 1,
+   "mixin_json": 2
+  },
+  "namespaces_data": [
+   "bosses_of_mass_destruction",
+   "c",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "bosses_of_mass_destruction"
+  ],
+  "total_entries": 739,
+  "error": null
+ },
+ {
+  "file": "Bookshelf-Forge-1.20.1-20.2.15.jar",
+  "size": 343925,
+  "modId": "bookshelf",
+  "version": "20.2.15",
+  "displayName": "Bookshelf",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "bookshelf"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 16,
+   "mixin_json": 2,
+   "data_other": 3,
+   "damage_types": 2,
+   "data_other:structures": 2,
+   "tags": 36,
+   "png_files": 1,
+   "classes": 180
+  },
+  "namespaces_data": [
+   "bookshelf",
+   "forge"
+  ],
+  "namespaces_assets": [
+   "bookshelf"
+  ],
+  "total_entries": 330,
+  "error": null
+ },
+ {
+  "file": "Bountiful-6.0.4+1.20.1-forge.jar",
+  "size": 502662,
+  "modId": "bountiful",
+  "version": "6.0.4+1.20.1",
+  "displayName": "Bountiful",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "bountiful"
+   },
+   {
+    "id": "bountiful"
+   },
+   {
+    "id": "bountiful"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "textures": 23,
+   "models": 13,
+   "lang": 11,
+   "blockstates": 2,
+   "data_other": 2,
+   "data_other:structures": 5,
+   "recipes": 4,
+   "loot_tables": 3,
+   "data_other:bounty_decrees": 14,
+   "data_other:bounty_pools": 36,
+   "classes": 153
+  },
+  "namespaces_data": [
+   "bountiful"
+  ],
+  "namespaces_assets": [
+   "bountiful"
+  ],
+  "total_entries": 299,
+  "error": null
+ },
+ {
+  "file": "CerbonsAPI-Forge-1.20.1-1.1.0.jar",
+  "size": 241148,
+  "modId": "cerbons_api",
+  "version": "1.1.0",
+  "displayName": "Cerbons API",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "cerbons_api"
+   },
+   {
+    "id": "cerbons_api"
+   }
+  ],
+  "counts": {
+   "png_files": 1,
+   "mixin_json": 2,
+   "classes": 87
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 132,
+  "error": null
+ },
+ {
+  "file": "Clear-Water-2.1.jar",
+  "size": 24435,
+  "modId": "clearwater",
+  "version": "2.1",
+  "displayName": "Clear Water",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "clearwater"
+   },
+   {
+    "id": "clearwater"
+   },
+   {
+    "id": "clearwater"
+   }
+  ],
+  "counts": {
+   "png_files": 1,
+   "assets_other": 2,
+   "lang": 2,
+   "classes": 10
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "clearwater"
+  ],
+  "total_entries": 23,
+  "error": null
+ },
+ {
+  "file": "CombatEvolution-2.1.7.jar",
+  "size": 2435672,
+  "modId": "combat_evolution",
+  "version": "2.1.7",
+  "displayName": "Combat Evolution",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "combat_evolution"
+   },
+   {
+    "id": "combat_evolution"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "assets_other:animmodels": 14,
+   "lang": 3,
+   "particles": 3,
+   "sounds": 7,
+   "textures": 25,
+   "mixin_json": 1,
+   "data_other": 3,
+   "damage_types": 2,
+   "data_other:skill_parameters": 2,
+   "tags": 9,
+   "classes": 159
+  },
+  "namespaces_data": [
+   "combat_evolution",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "combat_evolution"
+  ],
+  "total_entries": 288,
+  "error": null
+ },
+ {
+  "file": "Corgilib-Forge-1.20.1-4.0.3.4.jar",
+  "size": 360700,
+  "modId": "corgilib",
+  "version": "4.0.3.4",
+  "displayName": "CorgiLib",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "corgilib"
+   },
+   {
+    "id": "corgilib"
+   }
+  ],
+  "counts": {
+   "classes": 152,
+   "assets_other": 3,
+   "textures": 3,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "corgilib"
+  ],
+  "total_entries": 206,
+  "error": null
+ },
+ {
+  "file": "CustomSkinLoader_ForgeV2-14.28.jar",
+  "size": 153877,
+  "modId": "customskinloader",
+  "version": "14.28",
+  "displayName": "CustomSkinLoader",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "customskinloader"
+   },
+   {
+    "id": "customskinloader"
+   }
+  ],
+  "counts": {
+   "mixin_json": 1,
+   "license_file": 1,
+   "classes": 99
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 128,
+  "error": null,
+  "license_file_head": "English(en)  LICENSE - Binary File You could not modify binary file. Feel free to use and share this mod and unmodified file in anyway like modpack. When using in modpack, you must put 'CustomSkinLoad"
+ },
+ {
+  "file": "Dodos Mobs 1.0.1 beta.jar",
+  "size": 1197246,
+  "modId": "dodosmobs",
+  "version": "2.64",
+  "displayName": "dodosmobs",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "dodosmobs"
+   },
+   {
+    "id": "dodosmobs"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "blockstates": 3,
+   "lang": 3,
+   "models": 8,
+   "particles": 6,
+   "sounds": 10,
+   "textures": 20,
+   "classes": 297,
+   "data_other": 3,
+   "damage_types": 2,
+   "loot_tables": 3,
+   "recipes": 3,
+   "data_other:structures": 6,
+   "tags": 8,
+   "worldgen": 15,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "dodosmobs",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "dodosmobs"
+  ],
+  "total_entries": 453,
+  "error": null
+ },
+ {
+  "file": "DungeonsArise-1.20.x-2.1.58-release.jar",
+  "size": 8762342,
+  "modId": "dungeons_arise",
+  "version": "2.1.58-1.20.x",
+  "displayName": "When Dungeons Arise",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "dungeons_arise"
+   },
+   {
+    "id": "dungeons_arise"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 6,
+   "textures": 2,
+   "data_other": 3,
+   "data_other:advancements": 40,
+   "loot_tables": 171,
+   "data_other:structures": 863,
+   "tags": 61,
+   "worldgen": 263,
+   "classes": 6,
+   "png_files": 1
+  },
+  "namespaces_data": [
+   "dungeons_arise",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "dungeons_arise"
+  ],
+  "total_entries": 1426,
+  "error": null
+ },
+ {
+  "file": "EnchantingInfuser-v8.0.3-1.20.1-Forge.jar",
+  "size": 177437,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "enchantinginfuser"
+   },
+   {
+    "id": "enchantinginfuser"
+   },
+   {
+    "id": "enchantinginfuser"
+   }
+  ],
+  "counts": {
+   "license_file": 2,
+   "assets_other": 3,
+   "blockstates": 3,
+   "lang": 8,
+   "models": 7,
+   "textures": 13,
+   "atlases": 2,
+   "data_other": 3,
+   "data_other:advancements": 5,
+   "loot_tables": 4,
+   "recipes": 3,
+   "tags": 4,
+   "classes": 49,
+   "png_files": 2
+  },
+  "namespaces_data": [
+   "enchantinginfuser",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "enchantinginfuser",
+   "minecraft"
+  ],
+  "total_entries": 146,
+  "error": null,
+  "license_file_head": "Mozilla Public License Version 2.0 ==================================  1. Definitions --------------  1.1. \"Contributor\"     means each individual or legal entity that creates, contributes to     the "
+ },
+ {
+  "file": "EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+  "size": 66883,
+  "modId": "enchdesc",
+  "version": "17.1.21",
+  "displayName": "EnchantmentDescriptions",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "enchdesc"
+   },
+   {
+    "id": "enchdesc"
+   },
+   {
+    "id": "enchdesc"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 25,
+   "textures": 2,
+   "classes": 6
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "enchdesc"
+  ],
+  "total_entries": 44,
+  "error": null
+ },
+ {
+  "file": "EpicFight Nightfall-3.3.3-all.jar",
+  "size": 51986069,
+  "modId": "efn",
+  "version": "3.3.3",
+  "displayName": "EpicFight Nightfall",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "efn"
+   },
+   {
+    "id": "efn"
+   },
+   {
+    "id": "efn"
+   },
+   {
+    "id": "efn"
+   }
+  ],
+  "counts": {
+   "assets_other": 6,
+   "assets_other:animations": 12,
+   "assets_other:animmodels": 1039,
+   "assets_other:camera_animation": 5,
+   "assets_other:effeks": 69,
+   "assets_other:geo": 12,
+   "assets_other:item_skins": 24,
+   "lang": 8,
+   "models": 51,
+   "assets_other:particle_definitions": 9,
+   "particles": 56,
+   "assets_other:shaders": 46,
+   "sounds": 39,
+   "textures": 463,
+   "classes": 793,
+   "data_other": 3,
+   "data_other:advancements": 13,
+   "data_other:capabilities": 36,
+   "data_other:epicskills": 5,
+   "data_other:functions": 6,
+   "recipes": 45,
+   "data_other:skill_parameters": 30,
+   "loot_tables": 3,
+   "mixin_json": 2,
+   "png_files": 1
+  },
+  "namespaces_data": [
+   "efn",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "efn",
+   "epic_fight_avalon",
+   "epicfight",
+   "epicskills"
+  ],
+  "total_entries": 2893,
+  "error": null
+ },
+ {
+  "file": "Fancy-Trail1.20.1-1.2.2-all.jar",
+  "size": 5888419,
+  "modId": "fancy_trail",
+  "version": "1.2.2",
+  "displayName": "Fancy Trail",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "fancy_trail"
+   },
+   {
+    "id": "fancy_trail"
+   },
+   {
+    "id": "fancy_trail"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "particles": 19,
+   "assets_other:shaders": 35,
+   "textures": 7,
+   "classes": 87,
+   "mixin_json": 2,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "fancy_trail"
+  ],
+  "total_entries": 174,
+  "error": null
+ },
+ {
+  "file": "FastEvent-1.20.1-1.1.1.jar",
+  "size": 32785,
+  "modId": "fast_event",
+  "version": "1.1.1",
+  "displayName": "FastEvent",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "fast_event"
+   },
+   {
+    "id": "fast_event"
+   }
+  ],
+  "counts": {
+   "access_transformer": 1,
+   "mixin_json": 1,
+   "png_files": 1,
+   "classes": 5
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 18,
+  "error": null
+ },
+ {
+  "file": "GPUTape-1.18x-1.21x-1.0.5.1-forge.jar",
+  "size": 20295,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "gpu_tape"
+   },
+   {
+    "id": "gpu_tape"
+   }
+  ],
+  "counts": {
+   "classes": 5,
+   "mixin_json": 1,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 18,
+  "error": null
+ },
+ {
+  "file": "HungerStrike-1.20.1-8.0.0.jar",
+  "size": 33579,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "hungerstrike"
+   },
+   {
+    "id": "hungerstrike"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 2,
+   "classes": 19
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "hungerstrike"
+  ],
+  "total_entries": 35,
+  "error": null
+ },
+ {
+  "file": "Iceberg-1.20.1-forge-1.1.25.jar",
+  "size": 134551,
+  "modId": "iceberg",
+  "version": "${file.jarVersion}",
+  "displayName": "Iceberg",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "iceberg"
+   },
+   {
+    "id": "iceberg"
+   }
+  ],
+  "counts": {
+   "classes": 66,
+   "mixin_json": 1,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 84,
+  "error": null
+ },
+ {
+  "file": "InvMove-0.9.3+1.20.1-Forge.jar",
+  "size": 270522,
+  "modId": "invmove",
+  "version": "0.9.3",
+  "displayName": "InvMove",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "invmove"
+   },
+   {
+    "id": "invmove"
+   }
+  ],
+  "counts": {
+   "classes": 40,
+   "assets_other": 2,
+   "lang": 2,
+   "png_files": 1,
+   "mixin_json": 2
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "invmove"
+  ],
+  "total_entries": 68,
+  "error": null
+ },
+ {
+  "file": "ItemBorders-1.20.1-forge-1.2.2.jar",
+  "size": 20832,
+  "modId": "itemborders",
+  "version": "${file.jarVersion}",
+  "displayName": "Item Borders",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "itemborders"
+   },
+   {
+    "id": "itemborders"
+   },
+   {
+    "id": "itemborders"
+   },
+   {
+    "id": "itemborders"
+   }
+  ],
+  "counts": {
+   "classes": 7,
+   "png_files": 1,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 19,
+  "error": null
+ },
+ {
+  "file": "Jade-1.20.1-Forge-11.13.2.jar",
+  "size": 552486,
+  "modId": "jade",
+  "version": "${file.jarVersion}",
+  "displayName": "Jade",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "jade"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "assets_other:jade_themes": 5,
+   "lang": 13,
+   "textures": 2,
+   "png_files": 1,
+   "mixin_json": 1,
+   "classes": 242
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "jade"
+  ],
+  "total_entries": 302,
+  "error": null
+ },
+ {
+  "file": "JadeAddons-1.20.1-Forge-5.5.0.jar",
+  "size": 91771,
+  "modId": "jadeaddons",
+  "version": "${file.jarVersion}",
+  "displayName": "Jade Addons",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "jadeaddons"
+   },
+   {
+    "id": "jadeaddons"
+   }
+  ],
+  "counts": {
+   "classes": 35,
+   "assets_other": 2,
+   "assets_other:jade": 30,
+   "lang": 5,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "jadeaddons"
+  ],
+  "total_entries": 90,
+  "error": null
+ },
+ {
+  "file": "JustEnoughResources-1.20.1-1.4.0.247.jar",
+  "size": 276231,
+  "modId": "jeresources",
+  "version": "1.4.0.247",
+  "displayName": "Just Enough Resources",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "jeresources"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 12,
+   "textures": 9,
+   "access_transformer": 1,
+   "classes": 143
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "jeresources"
+  ],
+  "total_entries": 205,
+  "error": null
+ },
+ {
+  "file": "Kambrik-6.1.1+1.20.1-forge.jar",
+  "size": 325546,
+  "modId": "kambrik",
+  "version": "6.1.1+1.20.1",
+  "displayName": "Kambrik",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "kambrik"
+   },
+   {
+    "id": "kambrik"
+   }
+  ],
+  "counts": {
+   "mixin_json": 1,
+   "classes": 148
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 202,
+  "error": null
+ },
+ {
+  "file": "Krypton FNP-forge-1.20.1-0.2.28.2-1.20.1.jar",
+  "size": 1794016,
+  "modId": "krypton_fnp",
+  "version": "0.2.28.2-1.20.1",
+  "displayName": "Krypton FNP",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"krypton_fnp\""
+   },
+   {
+    "id": "\"krypton_fnp\""
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "mixin_json": 1,
+   "classes": 34
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "krypton_fnp"
+  ],
+  "total_entries": 72,
+  "error": null
+ },
+ {
+  "file": "L_Enders_Cataclysm-3.27-curios-fix.jar",
+  "size": 73915890,
+  "modId": "cataclysm",
+  "version": "3.27",
+  "displayName": "cataclysm",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "cataclysm"
+   },
+   {
+    "id": "cataclysm"
+   }
+  ],
+  "counts": {
+   "assets_other": 4,
+   "blockstates": 138,
+   "lang": 19,
+   "models": 539,
+   "particles": 44,
+   "sounds": 236,
+   "textures": 816,
+   "atlases": 3,
+   "mixin_json": 1,
+   "classes": 1344,
+   "data_other": 7,
+   "tags": 172,
+   "data_other:advancements": 22,
+   "data_other:curios": 9,
+   "damage_types": 16,
+   "data_other:forge": 5,
+   "loot_tables": 173,
+   "recipes": 195,
+   "data_other:structures": 189,
+   "data_other:trim_material": 5,
+   "data_other:weapon_attributes": 11,
+   "worldgen": 146
+  },
+  "namespaces_data": [
+   "alexscaves",
+   "cataclysm",
+   "curios",
+   "forge",
+   "iceandfire",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "cataclysm",
+   "minecraft"
+  ],
+  "total_entries": 4190,
+  "error": null
+ },
+ {
+  "file": "LegendaryTooltips-1.20.1-forge-1.4.5.jar",
+  "size": 55258,
+  "modId": "legendarytooltips",
+  "version": "${file.jarVersion}",
+  "displayName": "Legendary Tooltips",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "legendarytooltips"
+   },
+   {
+    "id": "legendarytooltips"
+   },
+   {
+    "id": "legendarytooltips"
+   },
+   {
+    "id": "legendarytooltips"
+   },
+   {
+    "id": "legendarytooltips"
+   }
+  ],
+  "counts": {
+   "classes": 15,
+   "assets_other": 3,
+   "textures": 3,
+   "png_files": 1,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "legendarytooltips"
+  ],
+  "total_entries": 34,
+  "error": null
+ },
+ {
+  "file": "ModernUI-Forge-1.20.1-3.12.0.1-universal.jar",
+  "size": 25104473,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "modernui"
+   },
+   {
+    "id": "modernui"
+   }
+  ],
+  "counts": {
+   "mixin_json": 3,
+   "assets_other": 8,
+   "assets_other:shaders": 84,
+   "assets_other:emoji": 3585,
+   "fonts": 9,
+   "lang": 6,
+   "sounds": 3,
+   "textures": 4,
+   "classes": 1993,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "minecraft",
+   "modernui"
+  ],
+  "total_entries": 5784,
+  "error": null
+ },
+ {
+  "file": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+  "size": 76237,
+  "modId": "mousetweaks",
+  "version": "${file.jarVersion}",
+  "displayName": "Mouse Tweaks",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [],
+  "counts": {
+   "mixin_json": 3,
+   "png_files": 1,
+   "classes": 23
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 37,
+  "error": null
+ },
+ {
+  "file": "NaturesCompass-1.20.1-1.12.0-forge.jar",
+  "size": 227495,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "naturescompass"
+   },
+   {
+    "id": "naturescompass"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 22,
+   "models": 34,
+   "textures": 41,
+   "classes": 34,
+   "data_other": 3,
+   "tags": 3,
+   "data_other:advancements": 5,
+   "recipes": 3
+  },
+  "namespaces_data": [
+   "minecraft",
+   "naturescompass"
+  ],
+  "namespaces_assets": [
+   "naturescompass"
+  ],
+  "total_entries": 162,
+  "error": null
+ },
+ {
+  "file": "Nightfall Enhance-1.1.1-all.jar",
+  "size": 8814357,
+  "modId": "efn_enhance",
+  "version": "1.1.1",
+  "displayName": "Nightfall Enhance",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "efn_enhance"
+   },
+   {
+    "id": "efn_enhance"
+   },
+   {
+    "id": "efn_enhance"
+   },
+   {
+    "id": "efn_enhance"
+   },
+   {
+    "id": "efn_enhance"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "assets_other:animmodels": 51,
+   "assets_other:effeks": 43,
+   "assets_other:item_skins": 2,
+   "lang": 3,
+   "particles": 5,
+   "assets_other:shaders": 8,
+   "sounds": 2,
+   "textures": 52,
+   "classes": 58,
+   "mixin_json": 2,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "efn_enhance"
+  ],
+  "total_entries": 266,
+  "error": null
+ },
+ {
+  "file": "Oh-The-Biomes-Weve-Gone-Forge-1.7.5.jar",
+  "size": 19308698,
+  "modId": "biomeswevegone",
+  "version": "1.7.5",
+  "displayName": "Oh The Biomes We've Gone",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "biomeswevegone"
+   },
+   {
+    "id": "biomeswevegone"
+   },
+   {
+    "id": "biomeswevegone"
+   },
+   {
+    "id": "biomeswevegone"
+   },
+   {
+    "id": "biomeswevegone"
+   }
+  ],
+  "counts": {
+   "png_files": 2,
+   "classes": 254,
+   "assets_other": 3,
+   "assets_other:animations": 4,
+   "blockstates": 979,
+   "assets_other:geo": 4,
+   "lang": 14,
+   "models": 2580,
+   "particles": 9,
+   "sounds": 15,
+   "textures": 1113,
+   "mixin_json": 1,
+   "data_other": 6,
+   "data_other:advancements": 807,
+   "damage_types": 3,
+   "data_other:forge": 9,
+   "data_other:loot_modifiers": 4,
+   "loot_tables": 955,
+   "recipes": 777,
+   "data_other:structures": 681,
+   "tags": 411,
+   "worldgen": 827,
+   "data_other:pool_additions": 26,
+   "data_other:rs_pieces_spawn_counts_additions": 13
+  },
+  "namespaces_data": [
+   "biomeswevegone",
+   "forge",
+   "minecraft",
+   "repurposed_structures",
+   "sereneseasons"
+  ],
+  "namespaces_assets": [
+   "biomeswevegone"
+  ],
+  "total_entries": 9603,
+  "error": null
+ },
+ {
+  "file": "Oh-The-Trees-Youll-Grow-forge-1.20.1-1.6.0.jar",
+  "size": 168345,
+  "modId": "ohthetreesyoullgrow",
+  "version": "1.6.0",
+  "displayName": "Oh The Trees You'll Grow",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "ohthetreesyoullgrow"
+   },
+   {
+    "id": "ohthetreesyoullgrow"
+   }
+  ],
+  "counts": {
+   "classes": 36,
+   "data_other": 2,
+   "data_other:structures": 13,
+   "worldgen": 20,
+   "png_files": 1,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "ohthetreesyoullgrow"
+  ],
+  "namespaces_assets": [],
+  "total_entries": 99,
+  "error": null
+ },
+ {
+  "file": "Patchouli-1.20.1-85-FORGE.jar",
+  "size": 642732,
+  "modId": "patchouli",
+  "version": "${file.jarVersion}",
+  "displayName": "Patchouli",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "patchouli"
+   },
+   {
+    "id": "patchouli"
+   }
+  ],
+  "counts": {
+   "assets_other": 4,
+   "lang": 13,
+   "models": 11,
+   "sounds": 3,
+   "textures": 20,
+   "data_other": 2,
+   "tags": 4,
+   "png_files": 1,
+   "mixin_json": 1,
+   "classes": 196
+  },
+  "namespaces_data": [
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "patchouli"
+  ],
+  "total_entries": 299,
+  "error": null
+ },
+ {
+  "file": "Placebo-1.20.1-8.6.3.jar",
+  "size": 282474,
+  "modId": "placebo",
+  "version": "8.6.3",
+  "displayName": "Placebo",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "placebo"
+   }
+  ],
+  "counts": {
+   "mixin_json": 2,
+   "assets_other": 3,
+   "atlases": 2,
+   "lang": 8,
+   "textures": 18,
+   "classes": 153
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "minecraft",
+   "placebo"
+  ],
+  "total_entries": 222,
+  "error": null
+ },
+ {
+  "file": "Prism-1.20.1-forge-1.0.5.jar",
+  "size": 52205,
+  "modId": "prism",
+  "version": "1.0.5",
+  "displayName": "Prism",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "prism"
+   },
+   {
+    "id": "prism"
+   }
+  ],
+  "counts": {
+   "classes": 17,
+   "png_files": 1,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 33,
+  "error": null
+ },
+ {
+  "file": "PuzzlesLib-v8.1.33-1.20.1-Forge.jar",
+  "size": 1342987,
+  "modId": "puzzleslib",
+  "version": "8.1.33",
+  "displayName": "Puzzles Lib",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "puzzleslib"
+   },
+   {
+    "id": "puzzleslib"
+   },
+   {
+    "id": "puzzleslib"
+   }
+  ],
+  "counts": {
+   "license_file": 2,
+   "classes": 728,
+   "png_files": 2,
+   "mixin_json": 2
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 863,
+  "error": null,
+  "license_file_head": "Mozilla Public License Version 2.0 ==================================  1. Definitions --------------  1.1. \"Contributor\"     means each individual or legal entity that creates, contributes to     the "
+ },
+ {
+  "file": "Quark-4.0-462.jar",
+  "size": 14935230,
+  "modId": "quark",
+  "version": "${file.jarVersion}",
+  "displayName": "Quark",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "quark"
+   },
+   {
+    "id": "quark"
+   },
+   {
+    "id": "quark"
+   },
+   {
+    "id": "quark"
+   }
+  ],
+  "counts": {
+   "classes": 936,
+   "mixin_json": 3,
+   "assets_other": 8,
+   "assets_other:tag": 3,
+   "textures": 1065,
+   "models": 2543,
+   "atlases": 2,
+   "assets_other:emotes": 19,
+   "particles": 3,
+   "assets_other:shaders": 30,
+   "sounds": 49,
+   "lang": 25,
+   "blockstates": 810,
+   "png_files": 1,
+   "data_other": 5,
+   "tags": 288,
+   "recipes": 1669,
+   "loot_tables": 841,
+   "damage_types": 2,
+   "data_other:structures": 44,
+   "data_other:advancements": 30,
+   "worldgen": 19
+  },
+  "namespaces_data": [
+   "forge",
+   "lootr",
+   "minecraft",
+   "quark"
+  ],
+  "namespaces_assets": [
+   "emi",
+   "minecraft",
+   "quark",
+   "zeta"
+  ],
+  "total_entries": 8562,
+  "error": null
+ },
+ {
+  "file": "Ribbits-1.20.1-Forge-3.0.5.jar",
+  "size": 2223589,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "ribbits"
+   },
+   {
+    "id": "ribbits"
+   },
+   {
+    "id": "ribbits"
+   },
+   {
+    "id": "ribbits"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "assets_other:animations": 2,
+   "blockstates": 15,
+   "assets_other:geo": 32,
+   "lang": 12,
+   "models": 70,
+   "particles": 2,
+   "sounds": 21,
+   "textures": 43,
+   "classes": 110,
+   "data_other": 4,
+   "tags": 33,
+   "data_other:advancements": 8,
+   "loot_tables": 23,
+   "recipes": 12,
+   "data_other:structures": 34,
+   "worldgen": 26,
+   "png_files": 2,
+   "mixin_json": 2
+  },
+  "namespaces_data": [
+   "alexsmobs",
+   "minecraft",
+   "ribbits"
+  ],
+  "namespaces_assets": [
+   "ribbits"
+  ],
+  "total_entries": 500,
+  "error": null
+ },
+ {
+  "file": "Tab-Stats-1.20-1.0.5.jar",
+  "size": 107129,
+  "modId": "tabstats",
+  "version": "1.0.5",
+  "displayName": "Tab Stats",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "tabstats"
+   },
+   {
+    "id": "tabstats"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 2,
+   "classes": 54,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "tabstats"
+  ],
+  "total_entries": 97,
+  "error": null
+ },
+ {
+  "file": "TaxFreeLevels-1.4.17-forge-1.20.1.jar",
+  "size": 223855,
+  "modId": "taxfreelevels",
+  "version": "1.4.17",
+  "displayName": "Tax Free Levels",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "taxfreelevels"
+   },
+   {
+    "id": "taxfreelevels"
+   },
+   {
+    "id": "taxfreelevels"
+   }
+  ],
+  "counts": {
+   "classes": 26,
+   "assets_other": 2,
+   "lang": 3,
+   "png_files": 1,
+   "mixin_json": 2
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "taxfreelevels"
+  ],
+  "total_entries": 51,
+  "error": null
+ },
+ {
+  "file": "TerraBlender-forge-1.20.1-3.0.1.10.jar",
+  "size": 107532,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "terrablender"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 7,
+   "data_other": 2,
+   "tags": 4,
+   "worldgen": 3,
+   "png_files": 2,
+   "access_transformer": 1,
+   "mixin_json": 2,
+   "classes": 53
+  },
+  "namespaces_data": [
+   "terrablender"
+  ],
+  "namespaces_assets": [
+   "terrablender"
+  ],
+  "total_entries": 92,
+  "error": null
+ },
+ {
+  "file": "Towns-and-Towers-1.12-Fabric+Forge.jar",
+  "size": 2864275,
+  "modId": "t_and_t",
+  "version": "${file.jarVersion}",
+  "displayName": "Towns and Towers",
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "mc": ">=1.19.3",
+  "loader": "fabric",
+  "deps": [
+   {
+    "id": "t_and_t"
+   },
+   {
+    "id": "t_and_t"
+   },
+   {
+    "id": "t_and_t"
+   },
+   {
+    "id": "fabricloader",
+    "range": ">=0.12.0"
+   },
+   {
+    "id": "fabric",
+    "range": "*"
+   },
+   {
+    "id": "cristellib",
+    "range": "*"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "data_other": 5,
+   "data_other:copy_file": 2,
+   "data_other:data_packs": 2,
+   "data_other:structure_configs": 3,
+   "loot_tables": 20,
+   "data_other:structures": 1007,
+   "worldgen": 386,
+   "tags": 80,
+   "classes": 1,
+   "license_file": 1,
+   "nbt_files": 3,
+   "png_files": 1
+  },
+  "namespaces_data": [
+   "cristellib",
+   "kaisyn",
+   "minecraft",
+   "towns_and_towers"
+  ],
+  "namespaces_assets": [
+   "t_and_t"
+  ],
+  "total_entries": 1532,
+  "error": null,
+  "license_file_head": "You may use this mod in a modpack as long as you give credit (Linking back to this page), you do not make any changes to the mod aside from config files, and you follow all of the other terms listed i"
+ },
+ {
+  "file": "TravelersTitles-1.20-Forge-4.0.2.jar",
+  "size": 228191,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "travelerstitles"
+   },
+   {
+    "id": "travelerstitles"
+   },
+   {
+    "id": "travelerstitles"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "lang": 6,
+   "sounds": 4,
+   "classes": 35,
+   "data_other": 2,
+   "tags": 4,
+   "png_files": 1,
+   "mixin_json": 2
+  },
+  "namespaces_data": [
+   "travelerstitles"
+  ],
+  "namespaces_assets": [
+   "travelerstitles"
+  ],
+  "total_entries": 77,
+  "error": null
+ },
+ {
+  "file": "VIX-1.0.2-all.jar",
+  "size": 494107,
+  "modId": "vix",
+  "version": "1.0.2",
+  "displayName": "VIX",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "vix"
+   },
+   {
+    "id": "vix"
+   }
+  ],
+  "counts": {
+   "classes": 53,
+   "mixin_json": 2,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 84,
+  "error": null
+ },
+ {
+  "file": "WeaponsOfMiracles-2.0.15-mc1.20.1-forge.jar",
+  "size": 20276434,
+  "modId": "wom",
+  "version": "2.0.15",
+  "displayName": "Weapons of miracle",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "wom"
+   },
+   {
+    "id": "wom"
+   },
+   {
+    "id": "wom"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "assets_other:animmodels": 763,
+   "assets_other:item_skins": 27,
+   "lang": 2,
+   "models": 129,
+   "particles": 45,
+   "sounds": 13,
+   "textures": 395,
+   "data_other": 2,
+   "data_other:capabilities": 29,
+   "data_other:epicskills": 7,
+   "data_other:forge": 7,
+   "recipes": 37,
+   "data_other:skill_parameters": 57,
+   "mixin_json": 2,
+   "classes": 326,
+   "png_files": 1
+  },
+  "namespaces_data": [
+   "wom"
+  ],
+  "namespaces_assets": [
+   "wom"
+  ],
+  "total_entries": 1909,
+  "error": null
+ },
+ {
+  "file": "YouDied-1.20-3.0.0.17-forge.jar",
+  "size": 289212,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "you_died"
+   },
+   {
+    "id": "you_died"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "lang": 2,
+   "sounds": 2,
+   "fonts": 3,
+   "png_files": 1,
+   "classes": 6
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "you_died"
+  ],
+  "total_entries": 30,
+  "error": null
+ },
+ {
+  "file": "YungsApi-1.20-Forge-4.0.6.jar",
+  "size": 370524,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "yungsapi"
+   },
+   {
+    "id": "yungsapi"
+   }
+  ],
+  "counts": {
+   "png_files": 4,
+   "classes": 167,
+   "mixin_json": 2
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 221,
+  "error": null
+ },
+ {
+  "file": "YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+  "size": 387111,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "betterendisland"
+   },
+   {
+    "id": "betterendisland"
+   },
+   {
+    "id": "betterendisland"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 2,
+   "mixin_json": 2,
+   "png_files": 4,
+   "classes": 40,
+   "data_other": 3,
+   "data_other:structures": 42,
+   "tags": 6
+  },
+  "namespaces_data": [
+   "betterendisland",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "betterendisland"
+  ],
+  "total_entries": 121,
+  "error": null
+ },
+ {
+  "file": "YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+  "size": 619255,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "betterfortresses"
+   },
+   {
+    "id": "betterfortresses"
+   },
+   {
+    "id": "betterfortresses"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 4,
+   "mixin_json": 2,
+   "png_files": 4,
+   "classes": 31,
+   "data_other": 4,
+   "loot_tables": 11,
+   "data_other:structures": 180,
+   "tags": 13,
+   "worldgen": 24,
+   "data_other:advancements": 3
+  },
+  "namespaces_data": [
+   "betterfortresses",
+   "minecraft",
+   "morevillagers"
+  ],
+  "namespaces_assets": [
+   "betterfortresses"
+  ],
+  "total_entries": 299,
+  "error": null
+ },
+ {
+  "file": "YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+  "size": 1033262,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "betteroceanmonuments"
+   },
+   {
+    "id": "betteroceanmonuments"
+   },
+   {
+    "id": "betteroceanmonuments"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 4,
+   "mixin_json": 2,
+   "png_files": 4,
+   "classes": 33,
+   "data_other": 3,
+   "loot_tables": 3,
+   "data_other:structures": 68,
+   "tags": 11,
+   "worldgen": 21
+  },
+  "namespaces_data": [
+   "betteroceanmonuments",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "betteroceanmonuments"
+  ],
+  "total_entries": 171,
+  "error": null
+ },
+ {
+  "file": "Zeta-1.0-31.jar",
+  "size": 1006518,
+  "modId": "zeta",
+  "version": "${file.jarVersion}",
+  "displayName": "Zeta",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "zeta"
+   },
+   {
+    "id": "zeta"
+   }
+  ],
+  "counts": {
+   "classes": 696,
+   "mixin_json": 3,
+   "assets_other": 2,
+   "lang": 4,
+   "data_other": 2,
+   "data_other:forge": 3
+  },
+  "namespaces_data": [
+   "zeta"
+  ],
+  "namespaces_assets": [
+   "zeta"
+  ],
+  "total_entries": 799,
+  "error": null
+ },
+ {
+  "file": "aaa_particles-forge-1.20.1-2.2.1-beta.2.jar",
+  "size": 5252656,
+  "modId": "aaa_particles",
+  "version": "2.2.1-beta.2",
+  "displayName": "AAA Particles",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "aaa_particles"
+   },
+   {
+    "id": "aaa_particles"
+   }
+  ],
+  "counts": {
+   "classes": 87,
+   "license_file": 1,
+   "mixin_json": 2,
+   "assets_other": 6,
+   "assets_other:effeks": 4
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "aaa_particles"
+  ],
+  "total_entries": 140,
+  "error": null
+ },
+ {
+  "file": "aaa_particles_world-forge-1.20.1-2.0.0-beta.1.jar",
+  "size": 8863066,
+  "modId": "aaa_particles_world",
+  "version": "2.0.0-beta.1",
+  "displayName": "AAA Particles: World",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "aaa_particles_world"
+   },
+   {
+    "id": "aaa_particles_world"
+   },
+   {
+    "id": "aaa_particles_world"
+   },
+   {
+    "id": "aaa_particles_world"
+   }
+  ],
+  "counts": {
+   "license_file": 1,
+   "mixin_json": 1,
+   "assets_other": 4,
+   "assets_other:effeks": 80,
+   "sounds": 5,
+   "classes": 39
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "aaa_particles_world"
+  ],
+  "total_entries": 153,
+  "error": null
+ },
+ {
+  "file": "acceleratedrendering-1.0.8-1.20.1-alpha.jar",
+  "size": 686792,
+  "modId": "acceleratedrendering",
+  "version": "1.0.8-1.20.1-alpha",
+  "displayName": "Accelerated Rendering",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "acceleratedrendering"
+   },
+   {
+    "id": "acceleratedrendering"
+   }
+  ],
+  "counts": {
+   "mixin_json": 15,
+   "assets_other": 2,
+   "lang": 3,
+   "assets_other:shaders": 48,
+   "classes": 291,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "acceleratedrendering"
+  ],
+  "total_entries": 455,
+  "error": null
+ },
+ {
+  "file": "aether-1.20.1-1.5.2-neoforge.jar",
+  "size": 39746319,
+  "modId": "aether",
+  "version": "${file.jarVersion}",
+  "displayName": "The Aether",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "aether"
+   },
+   {
+    "id": "aether"
+   },
+   {
+    "id": "aether"
+   }
+  ],
+  "counts": {
+   "mixin_json": 1,
+   "png_files": 382,
+   "assets_other": 4,
+   "blockstates": 132,
+   "fonts": 2,
+   "lang": 40,
+   "models": 815,
+   "particles": 10,
+   "assets_other:shaders": 3,
+   "sounds": 95,
+   "textures": 615,
+   "atlases": 4,
+   "classes": 977,
+   "data_other": 7,
+   "data_other:advancements": 353,
+   "damage_types": 10,
+   "dimensions": 2,
+   "data_other:dimension_type": 2,
+   "data_other:functions": 5,
+   "data_other:loot_modifiers": 13,
+   "loot_tables": 203,
+   "recipes": 372,
+   "data_other:structures": 39,
+   "tags": 329,
+   "data_other:trim_material": 4,
+   "worldgen": 75
+  },
+  "namespaces_data": [
+   "aether",
+   "curios",
+   "forge",
+   "minecraft",
+   "randomium",
+   "supplementaries"
+  ],
+  "namespaces_assets": [
+   "aether",
+   "minecraft"
+  ],
+  "total_entries": 4948,
+  "error": null
+ },
+ {
+  "file": "alexsmobs-1.22.9.jar",
+  "size": 26350793,
+  "modId": "alexsmobs",
+  "version": "1.22.9",
+  "displayName": "Alex's Mobs",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "alexsmobs"
+   },
+   {
+    "id": "alexsmobs"
+   }
+  ],
+  "counts": {
+   "assets_other": 4,
+   "blockstates": 38,
+   "assets_other:book": 1456,
+   "lang": 24,
+   "models": 441,
+   "particles": 23,
+   "assets_other:skate_model_mappings": 73,
+   "sounds": 577,
+   "textures": 786,
+   "classes": 1118,
+   "data_other": 5,
+   "data_other:advancements": 108,
+   "data_other:capsid_recipes": 5,
+   "damage_types": 3,
+   "data_other:forge": 6,
+   "data_other:loot_modifiers": 7,
+   "loot_tables": 143,
+   "recipes": 85,
+   "tags": 278,
+   "worldgen": 5
+  },
+  "namespaces_data": [
+   "alexsmobs",
+   "domesticationinnovation",
+   "forge",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "alexsmobs"
+  ],
+  "total_entries": 5222,
+  "error": null
+ },
+ {
+  "file": "architectury-9.2.14-forge.jar",
+  "size": 580602,
+  "modId": "architectury",
+  "version": "9.2.14",
+  "displayName": "Architectury",
+  "license": "LGPL-3",
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "architectury"
+   },
+   {
+    "id": "architectury"
+   }
+  ],
+  "counts": {
+   "mixin_json": 2,
+   "classes": 382,
+   "data_other": 2,
+   "data_other:forge": 3,
+   "png_files": 1
+  },
+  "namespaces_data": [
+   "architectury"
+  ],
+  "namespaces_assets": [],
+  "total_entries": 482,
+  "error": null
+ },
+ {
+  "file": "ares_hud-1.2.1-all.jar",
+  "size": 858862,
+  "modId": "ares_hud",
+  "version": "1.2.1",
+  "displayName": "Ares HUD",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "ares_hud"
+   },
+   {
+    "id": "ares_hud"
+   },
+   {
+    "id": "ares_hud"
+   }
+  ],
+  "counts": {
+   "mixin_json": 1,
+   "assets_other": 2,
+   "lang": 3,
+   "textures": 52,
+   "classes": 59,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "ares_hud"
+  ],
+  "total_entries": 145,
+  "error": null
+ },
+ {
+  "file": "armourersworkshop-forge-1.20.1-3.2.7-beta.jar",
+  "size": 5904485,
+  "modId": "armourers_workshop",
+  "version": "3.2.7-beta",
+  "displayName": "Armourer's Workshop",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "armourers_workshop"
+   },
+   {
+    "id": "armourers_workshop"
+   }
+  ],
+  "counts": {
+   "classes": 2461,
+   "mixin_json": 4,
+   "assets_other": 3,
+   "blockstates": 17,
+   "lang": 32,
+   "models": 106,
+   "sounds": 23,
+   "textures": 251,
+   "data_other": 6,
+   "loot_tables": 17,
+   "recipes": 41,
+   "data_other:skin": 53,
+   "tags": 52,
+   "png_files": 1
+  },
+  "namespaces_data": [
+   "armourers_workshop",
+   "c",
+   "carryon",
+   "create",
+   "jade"
+  ],
+  "namespaces_assets": [
+   "armourers_workshop"
+  ],
+  "total_entries": 3393,
+  "error": null
+ },
+ {
+  "file": "artifacts-forge-9.5.19.jar",
+  "size": 850974,
+  "modId": "artifacts",
+  "version": "9.5.19",
+  "displayName": "Artifacts",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "artifacts"
+   },
+   {
+    "id": "artifacts"
+   },
+   {
+    "id": "artifacts"
+   },
+   {
+    "id": "artifacts"
+   },
+   {
+    "id": "artifacts"
+   },
+   {
+    "id": "artifacts"
+   }
+  ],
+  "counts": {
+   "classes": 178,
+   "assets_other": 4,
+   "lang": 18,
+   "models": 52,
+   "sounds": 9,
+   "textures": 113,
+   "atlases": 2,
+   "data_other": 7,
+   "data_other:advancements": 4,
+   "data_other:curios": 6,
+   "data_other:forge": 3,
+   "data_other:loot_modifiers": 45,
+   "loot_tables": 72,
+   "recipes": 4,
+   "tags": 37,
+   "worldgen": 5,
+   "png_files": 1,
+   "mixin_json": 2
+  },
+  "namespaces_data": [
+   "artifacts",
+   "curios",
+   "forge",
+   "industrialforegoing",
+   "minecraft",
+   "origins"
+  ],
+  "namespaces_assets": [
+   "artifacts",
+   "minecraft"
+  ],
+  "total_entries": 651,
+  "error": null
+ },
+ {
+  "file": "azurelib-neo-1.20.1-3.1.9.jar",
+  "size": 1059994,
+  "modId": "azurelib",
+  "version": "3.1.9",
+  "displayName": "AzureLib",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "azurelib"
+   },
+   {
+    "id": "azurelib"
+   }
+  ],
+  "counts": {
+   "license_file": 1,
+   "assets_other": 2,
+   "assets_other:block": 2,
+   "blockstates": 2,
+   "assets_other:geo": 2,
+   "lang": 6,
+   "models": 3,
+   "textures": 6,
+   "mixin_json": 2,
+   "png_files": 1,
+   "classes": 503
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "azurelib"
+  ],
+  "total_entries": 647,
+  "error": null
+ },
+ {
+  "file": "ba_bt-1.20.1-3.0.0-beta3.2.1.jar",
+  "size": 54453322,
+  "modId": "ba_bt",
+  "version": "1.20.1-3.0.0-beta3.2.1",
+  "displayName": "Brass-Amber BattleTowers",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "ba_bt"
+   },
+   {
+    "id": "ba_bt"
+   }
+  ],
+  "counts": {
+   "png_files": 1,
+   "assets_other": 3,
+   "blockstates": 36,
+   "lang": 8,
+   "models": 136,
+   "sounds": 30,
+   "textures": 213,
+   "classes": 189,
+   "data_other": 4,
+   "data_other:advancements": 32,
+   "data_other:ba_bt": 19,
+   "loot_tables": 38,
+   "recipes": 20,
+   "data_other:structures": 54,
+   "tags": 47,
+   "worldgen": 9
+  },
+  "namespaces_data": [
+   "ba_bt",
+   "forge",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "ba_bt"
+  ],
+  "total_entries": 894,
+  "error": null
+ },
+ {
+  "file": "balm-forge-1.20.1-7.3.38-all.jar",
+  "size": 591397,
+  "modId": "balm",
+  "version": "7.3.38",
+  "displayName": "Balm",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "balm"
+   },
+   {
+    "id": "balm"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 3,
+   "png_files": 1,
+   "mixin_json": 1,
+   "data_other": 2,
+   "data_other:forge": 3,
+   "tags": 33,
+   "classes": 399
+  },
+  "namespaces_data": [
+   "balm"
+  ],
+  "namespaces_assets": [
+   "balm"
+  ],
+  "total_entries": 540,
+  "error": null
+ },
+ {
+  "file": "better_structure_block-forge1.20.1-2.1.0-all.jar",
+  "size": 646346,
+  "modId": "better_structure_block",
+  "version": "2.1.0",
+  "displayName": "Better Structure Block",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "better_structure_block"
+   },
+   {
+    "id": "better_structure_block"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "blockstates": 2,
+   "lang": 3,
+   "models": 5,
+   "mixin_json": 2,
+   "classes": 4
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "better_structure_block"
+  ],
+  "total_entries": 30,
+  "error": null
+ },
+ {
+  "file": "better_trident_model-1.1.0-all.jar",
+  "size": 293863,
+  "modId": "better_trident_model",
+  "version": "1.1.0",
+  "displayName": "BetterTridentModel",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"better_trident_model\""
+   },
+   {
+    "id": "\"better_trident_model\""
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "models": 10,
+   "textures": 3,
+   "mixin_json": 1,
+   "classes": 7
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "better_trident_model",
+   "minecraft"
+  ],
+  "total_entries": 40,
+  "error": null
+ },
+ {
+  "file": "betterendcities-1.0.0-1.20.1.jar",
+  "size": 81018,
+  "modId": "betterendcities",
+  "version": "1.0.0-1.20.1",
+  "displayName": "Better End Cities Vanilla",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "betterendcities"
+   },
+   {
+    "id": "betterendcities"
+   }
+  ],
+  "counts": {
+   "data_other": 2,
+   "data_other:structures": 22,
+   "classes": 2
+  },
+  "namespaces_data": [
+   "minecraft"
+  ],
+  "namespaces_assets": [],
+  "total_entries": 33,
+  "error": null
+ },
+ {
+  "file": "betterlockon-2.0.8-forge.jar",
+  "size": 441608,
+  "modId": "betterlockon",
+  "version": "2.0.8-forge",
+  "displayName": "Better Lock On",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "betterlockon"
+   },
+   {
+    "id": "betterlockon"
+   },
+   {
+    "id": "betterlockon"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 3,
+   "textures": 14,
+   "png_files": 1,
+   "mixin_json": 2,
+   "classes": 27
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "betterlockon"
+  ],
+  "total_entries": 69,
+  "error": null
+ },
+ {
+  "file": "beyonddimensions-1.20.1-forge-0.7.14.jar",
+  "size": 1533893,
+  "modId": "beyonddimensions",
+  "version": "0.7.14",
+  "displayName": "Beyond Dimensions",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "beyonddimensions"
+   },
+   {
+    "id": "beyonddimensions"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "blockstates": 14,
+   "lang": 11,
+   "models": 50,
+   "textures": 128,
+   "classes": 478,
+   "data_other": 6,
+   "data_other:advancements": 25,
+   "data_other:curios": 3,
+   "loot_tables": 16,
+   "recipes": 28,
+   "tags": 13
+  },
+  "namespaces_data": [
+   "beyonddimensions",
+   "create",
+   "curios",
+   "forge",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "beyonddimensions"
+  ],
+  "total_entries": 909,
+  "error": null
+ },
+ {
+  "file": "biomespy-1.3.3-all.jar",
+  "size": 231424,
+  "modId": "biomespy",
+  "version": "1.3.3",
+  "displayName": "BiomeSpy",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"biomespy\""
+   },
+   {
+    "id": "\"biomespy\""
+   }
+  ],
+  "counts": {
+   "mixin_json": 1,
+   "classes": 28,
+   "data_other": 2,
+   "tags": 4
+  },
+  "namespaces_data": [
+   "biomespy"
+  ],
+  "namespaces_assets": [],
+  "total_entries": 55,
+  "error": null
+ },
+ {
+  "file": "bookofdragons-1.31-1.20.1.jar",
+  "size": 4343370,
+  "modId": "bookofdragons",
+  "version": "1.31-1.20.1",
+  "displayName": "bookofdragons",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "bookofdragons"
+   },
+   {
+    "id": "bookofdragons"
+   },
+   {
+    "id": "bookofdragons"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "assets_other:animations": 13,
+   "blockstates": 9,
+   "assets_other:geo": 29,
+   "lang": 8,
+   "models": 78,
+   "particles": 8,
+   "sounds": 33,
+   "textures": 484,
+   "mixin_json": 2,
+   "data_other": 4,
+   "data_other:advancements": 13,
+   "data_other:dragon_attacks": 10,
+   "data_other:dragon_genetics": 10,
+   "loot_tables": 22,
+   "recipes": 5,
+   "data_other:species_stats": 9,
+   "data_other:structures": 22,
+   "tags": 24,
+   "worldgen": 40,
+   "classes": 472
+  },
+  "namespaces_data": [
+   "bookofdragons",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "bookofdragons"
+  ],
+  "total_entries": 1381,
+  "error": null
+ },
+ {
+  "file": "bountiful_npc-forge-1.20.1-1.0.5.jar",
+  "size": 149528,
+  "modId": "bountiful_npc",
+  "version": "1.0.5",
+  "displayName": "Bountiful Npc",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"bountiful_npc\""
+   },
+   {
+    "id": "\"bountiful_npc\""
+   },
+   {
+    "id": "\"bountiful_npc\""
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "lang": 3,
+   "sounds": 3,
+   "textures": 5,
+   "mixin_json": 1,
+   "png_files": 1,
+   "classes": 10,
+   "data_other": 3,
+   "data_other:lithostitched": 5,
+   "data_other:structures": 3,
+   "tags": 3
+  },
+  "namespaces_data": [
+   "bountiful_npc",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "bountiful_npc"
+  ],
+  "total_entries": 59,
+  "error": null
+ },
+ {
+  "file": "cataclysm_dimension-forge1.20.1-1.6.2.jar",
+  "size": 152827,
+  "modId": "cataclysm_dimension",
+  "version": "1.6.2",
+  "displayName": "Cataclysm Dimension",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "cataclysm_dimension"
+   },
+   {
+    "id": "cataclysm_dimension"
+   },
+   {
+    "id": "\"cataclysm_dimension\""
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 3,
+   "mixin_json": 1,
+   "classes": 14,
+   "data_other": 2,
+   "dimensions": 9,
+   "data_other:dimension_type": 9,
+   "worldgen": 7
+  },
+  "namespaces_data": [
+   "cataclysm_dimension"
+  ],
+  "namespaces_assets": [
+   "cataclysm_dimension"
+  ],
+  "total_entries": 224,
+  "error": null
+ },
+ {
+  "file": "chatplus-forge-2.8.1.jar",
+  "size": 27070339,
+  "modId": "chatplus",
+  "version": "2.8.1",
+  "displayName": "ChatPlus",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "chatplus"
+   },
+   {
+    "id": "chatplus"
+   },
+   {
+    "id": "chatplus"
+   },
+   {
+    "id": "chatplus"
+   }
+  ],
+  "counts": {
+   "classes": 442,
+   "assets_other": 5,
+   "lang": 2,
+   "mixin_json": 2,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "chatplus"
+  ],
+  "total_entries": 486,
+  "error": null
+ },
+ {
+  "file": "chloride-FORGE-mc1.20.1-v1.7.5.jar",
+  "size": 956080,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "chloride"
+   },
+   {
+    "id": "chloride"
+   },
+   {
+    "id": "chloride"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 6,
+   "mixin_json": 2,
+   "classes": 87,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "chloride"
+  ],
+  "total_entries": 226,
+  "error": null
+ },
+ {
+  "file": "cinematiccataclysm-1.0.1-1.20.1.jar",
+  "size": 700109,
+  "modId": "cinematiccataclysm",
+  "version": "1.0.1",
+  "displayName": "Cinematic Cataclysm",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "cinematiccataclysm"
+   },
+   {
+    "id": "cinematiccataclysm"
+   },
+   {
+    "id": "cinematiccataclysm"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 2,
+   "mixin_json": 1,
+   "classes": 28
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "cinematiccataclysm"
+  ],
+  "total_entries": 52,
+  "error": null
+ },
+ {
+  "file": "citadel-2.6.3-1.20.1.jar",
+  "size": 3185275,
+  "modId": "citadel",
+  "version": "2.6.3",
+  "displayName": "Citadel",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "citadel"
+   }
+  ],
+  "counts": {
+   "classes": 1419,
+   "assets_other": 4,
+   "blockstates": 2,
+   "assets_other:book": 9,
+   "lang": 2,
+   "models": 8,
+   "assets_other:shaders": 6,
+   "textures": 21,
+   "mixin_json": 1,
+   "png_files": 1,
+   "data_other": 2,
+   "data_other:forge": 3,
+   "loot_tables": 3,
+   "assets_other:videos": 1
+  },
+  "namespaces_data": [
+   "citadel"
+  ],
+  "namespaces_assets": [
+   "citadel"
+  ],
+  "total_entries": 1648,
+  "error": null
+ },
+ {
+  "file": "cloth-config-11.1.136-forge.jar",
+  "size": 1181413,
+  "modId": "cloth_config",
+  "version": "11.1.136",
+  "displayName": "Cloth Config v10 API",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "cloth_config"
+   }
+  ],
+  "counts": {
+   "license_file": 1,
+   "assets_other": 2,
+   "textures": 3,
+   "lang": 24,
+   "png_files": 1,
+   "classes": 633
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "cloth-config2"
+  ],
+  "total_entries": 748,
+  "error": null,
+  "license_file_head": "GNU Lesser General Public License =================================  _Version 3, 29 June 2007_   _Copyright \u00a9 2007 Free Software Foundation, Inc. &lt;<http://fsf.org/>&gt;_  Everyone is permitted to c"
+ },
+ {
+  "file": "configured-forge-1.20.1-2.2.3.jar",
+  "size": 418929,
+  "modId": "configured",
+  "version": "2.2.3",
+  "displayName": "Configured",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"configured\""
+   },
+   {
+    "id": "\"configured\""
+   },
+   {
+    "id": "\"configured\""
+   },
+   {
+    "id": "\"configured\""
+   },
+   {
+    "id": "\"configured\""
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 6,
+   "textures": 4,
+   "classes": 120,
+   "mixin_json": 1,
+   "png_files": 3
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "configured"
+  ],
+  "total_entries": 171,
+  "error": null
+ },
+ {
+  "file": "coroutil-forge-1.20.1-1.3.7.jar",
+  "size": 64187,
+  "modId": "coroutil",
+  "version": "1.20.1-1.3.7",
+  "displayName": "CoroUtil",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "coroutil"
+   },
+   {
+    "id": "coroutil"
+   }
+  ],
+  "counts": {
+   "classes": 44,
+   "mixin_json": 2
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 64,
+  "error": null
+ },
+ {
+  "file": "cosmeticarmorreworked-1.20.1-v1a.jar",
+  "size": 88752,
+  "modId": "cosmeticarmorreworked",
+  "version": "1.20.1-v1a",
+  "displayName": "CosmeticArmorReworked",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "cosmeticarmorreworked"
+   }
+  ],
+  "counts": {
+   "license_file": 1,
+   "assets_other": 2,
+   "lang": 11,
+   "textures": 3,
+   "classes": 40
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "cosmeticarmorreworked"
+  ],
+  "total_entries": 77,
+  "error": null,
+  "license_file_head": "Minecraft Mod Public License ============================  Version 1.0.1  0. Definitions --------------  Minecraft: Denotes a copy of the Minecraft game licensed by Mojang AB  User: Anybody that inter"
+ },
+ {
+  "file": "cristellib-1.1.6-forge.jar",
+  "size": 431318,
+  "modId": "cristellib",
+  "version": "1.1.6",
+  "displayName": "Cristel Lib",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "cristellib"
+   },
+   {
+    "id": "cristellib"
+   }
+  ],
+  "counts": {
+   "license_file": 1,
+   "classes": 29,
+   "assets_other": 2,
+   "lang": 2,
+   "mixin_json": 2,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "cristellib"
+  ],
+  "total_entries": 59,
+  "error": null,
+  "license_file_head": "You may use this mod in a modpack as long as you give credit (Linking back to this page), you do not make any changes to the mod aside from config files, and you follow all of the other terms listed i"
+ },
+ {
+  "file": "cupboard-1.20.1-3.7.jar",
+  "size": 31643,
+  "modId": "cupboard",
+  "version": "${file.jarVersion}",
+  "displayName": "Cupboard utilities",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "cupboard"
+   },
+   {
+    "id": "cupboard"
+   }
+  ],
+  "counts": {
+   "classes": 18,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 32,
+  "error": null
+ },
+ {
+  "file": "curios-forge-5.14.1+1.20.1.jar",
+  "size": 398066,
+  "modId": "curios",
+  "version": "${file.jarVersion}",
+  "displayName": "Curios API",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "curios"
+   },
+   {
+    "id": "curios"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "lang": 14,
+   "textures": 20,
+   "atlases": 2,
+   "mixin_json": 1,
+   "png_files": 1,
+   "data_other": 2,
+   "data_other:curios": 12,
+   "classes": 143
+  },
+  "namespaces_data": [
+   "curios"
+  ],
+  "namespaces_assets": [
+   "curios",
+   "minecraft"
+  ],
+  "total_entries": 242,
+  "error": null
+ },
+ {
+  "file": "defaultoptions-forge-1.20.1-18.0.4.jar",
+  "size": 94684,
+  "modId": "defaultoptions",
+  "version": "18.0.4",
+  "displayName": "Default Options",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "defaultoptions"
+   },
+   {
+    "id": "defaultoptions"
+   },
+   {
+    "id": "defaultoptions"
+   }
+  ],
+  "counts": {
+   "license_file": 1,
+   "assets_other": 2,
+   "lang": 3,
+   "png_files": 1,
+   "mixin_json": 1,
+   "classes": 34
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "defaultoptions"
+  ],
+  "total_entries": 59,
+  "error": null
+ },
+ {
+  "file": "dodge_parry_reward-1.20.1forge-20.14.3.jar",
+  "size": 287404,
+  "modId": "dodge_parry_reward",
+  "version": "20.14.3",
+  "displayName": "Dodge Parry Reward",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"dodge_parry_reward\""
+   },
+   {
+    "id": "\"dodge_parry_reward\""
+   },
+   {
+    "id": "\"dodge_parry_reward\""
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 3,
+   "textures": 9,
+   "classes": 14,
+   "data_other": 2,
+   "data_other:epicskills": 6,
+   "data_other:skill_parameters": 6,
+   "mixin_json": 1,
+   "png_files": 1
+  },
+  "namespaces_data": [
+   "dodge_parry_reward"
+  ],
+  "namespaces_assets": [
+   "dodge_parry_reward"
+  ],
+  "total_entries": 59,
+  "error": null
+ },
+ {
+  "file": "domesticationinnovation-1.7.1-1.20.1.jar",
+  "size": 853614,
+  "modId": "domesticationinnovation",
+  "version": "1.7.1",
+  "displayName": "Domestication Innovation",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "domesticationinnovation"
+   },
+   {
+    "id": "domesticationinnovation"
+   }
+  ],
+  "counts": {
+   "classes": 137,
+   "assets_other": 3,
+   "blockstates": 19,
+   "lang": 13,
+   "models": 50,
+   "particles": 12,
+   "sounds": 27,
+   "textures": 74,
+   "data_other": 4,
+   "damage_types": 2,
+   "data_other:loot_modifiers": 10,
+   "loot_tables": 22,
+   "recipes": 37,
+   "data_other:structures": 6,
+   "tags": 20,
+   "mixin_json": 1,
+   "png_files": 1
+  },
+  "namespaces_data": [
+   "domesticationinnovation",
+   "forge",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "domesticationinnovation"
+  ],
+  "total_entries": 461,
+  "error": null
+ },
+ {
+  "file": "drippyloadingscreen_forge_3.1.0_MC_1.20.1.jar",
+  "size": 285003,
+  "modId": "drippyloadingscreen",
+  "version": "3.1.0",
+  "displayName": "Drippy Loading Screen",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "drippyloadingscreen"
+   },
+   {
+    "id": "drippyloadingscreen"
+   },
+   {
+    "id": "drippyloadingscreen"
+   },
+   {
+    "id": "drippyloadingscreen"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 10,
+   "textures": 2,
+   "classes": 41,
+   "png_files": 1,
+   "access_transformer": 1,
+   "mixin_json": 2
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "drippyloadingscreen"
+  ],
+  "total_entries": 88,
+  "error": null
+ },
+ {
+  "file": "dummmmmmy-1.20-2.0.12-forge.jar",
+  "size": 839685,
+  "modId": "dummmmmmy",
+  "version": "1.20-2.0.11",
+  "displayName": "MmmMmmMmmMmm",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "dummmmmmy"
+   },
+   {
+    "id": "dummmmmmy"
+   }
+  ],
+  "counts": {
+   "classes": 42,
+   "assets_other": 3,
+   "lang": 15,
+   "models": 3,
+   "particles": 3,
+   "textures": 14,
+   "data_other": 2,
+   "data_other:advancements": 3,
+   "damage_types": 3,
+   "recipes": 2,
+   "tags": 7,
+   "mixin_json": 2,
+   "png_files": 1
+  },
+  "namespaces_data": [
+   "dummmmmmy"
+  ],
+  "namespaces_assets": [
+   "dummmmmmy"
+  ],
+  "total_entries": 119,
+  "error": null
+ },
+ {
+  "file": "efs_iss-1.0.3.jar",
+  "size": 299741,
+  "modId": "efs_iss",
+  "version": "1.0.3",
+  "displayName": "Epic Fight Skill - Iron's Spells 'n Spellbooks",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"efs_iss\""
+   },
+   {
+    "id": "\"efs_iss\""
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 3,
+   "textures": 17,
+   "data_other": 2,
+   "data_other:skill_parameters": 3,
+   "mixin_json": 1,
+   "classes": 16
+  },
+  "namespaces_data": [
+   "efs_iss"
+  ],
+  "namespaces_assets": [
+   "efs_iss"
+  ],
+  "total_entries": 60,
+  "error": null
+ },
+ {
+  "file": "embeddium-0.3.31+mc1.20.1.jar",
+  "size": 1320675,
+  "modId": "embeddium",
+  "version": "0.3.31+mc1.20.1",
+  "displayName": "Embeddium",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "embeddium"
+   },
+   {
+    "id": "embeddium"
+   }
+  ],
+  "counts": {
+   "assets_other": 4,
+   "lang": 10,
+   "textures": 7,
+   "assets_other:shaders": 14,
+   "mixin_json": 1,
+   "png_files": 1,
+   "classes": 602
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "embeddium",
+   "minecraft",
+   "sodium"
+  ],
+  "total_entries": 885,
+  "error": null
+ },
+ {
+  "file": "entityculling-forge-1.10.2-mc1.20.1.jar",
+  "size": 1587585,
+  "modId": "entityculling",
+  "version": "1.10.2",
+  "displayName": "EntityCulling",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "entityculling"
+   }
+  ],
+  "counts": {
+   "license_file": 2,
+   "assets_other": 2,
+   "lang": 20,
+   "classes": 31,
+   "mixin_json": 2,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "entityculling"
+  ],
+  "total_entries": 85,
+  "error": null,
+  "license_file_head": "MIT License  Copyright (c) 2021 LogisticsCraft  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to de"
+ },
+ {
+  "file": "entityrespawner-1.1.0.jar",
+  "size": 23220,
+  "modId": "entityrespawner",
+  "version": "1.1.0",
+  "displayName": "Entity Respawner",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"entityrespawner\""
+   },
+   {
+    "id": "\"entityrespawner\""
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 2,
+   "classes": 7,
+   "data_other": 2,
+   "data_other:entity_to_respawn": 2,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "entityrespawner"
+  ],
+  "total_entries": 26,
+  "error": null
+ },
+ {
+  "file": "epic-fight-20.14.17-mc1.20.1-forge.jar",
+  "size": 8071119,
+  "modId": "epicfight",
+  "version": "20.14.17",
+  "displayName": "Epic Fight",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "epicfight"
+   },
+   {
+    "id": "epicfight"
+   }
+  ],
+  "counts": {
+   "license_file": 2,
+   "assets_other": 7,
+   "assets_other:controllers": 3,
+   "assets_other:animmodels": 591,
+   "blockstates": 2,
+   "assets_other:item_skins": 52,
+   "lang": 18,
+   "models": 66,
+   "assets_other:nativelib": 9,
+   "particles": 28,
+   "assets_other:shaders": 8,
+   "sounds": 56,
+   "textures": 189,
+   "assets_other:tips": 17,
+   "assets_other:animated_layers": 3,
+   "data_other": 4,
+   "data_other:capabilities": 113,
+   "damage_types": 3,
+   "data_other:loot_modifiers": 4,
+   "recipes": 32,
+   "data_other:skill_parameters": 43,
+   "tags": 9,
+   "png_files": 53,
+   "mixin_json": 2,
+   "classes": 1301
+  },
+  "namespaces_data": [
+   "epicfight",
+   "forge",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "controlify",
+   "epicfight",
+   "minecraft"
+  ],
+  "total_entries": 2796,
+  "error": null,
+  "license_file_head": "                    GNU GENERAL PUBLIC LICENSE\r                        Version 3, 29 June 2007\r \r  Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\r  Everyone is permitted to copy "
+ },
+ {
+  "file": "epic-fight-invincible-lib-20.14.8.2-mc1.20.1-forge.jar",
+  "size": 268536,
+  "modId": "invincible",
+  "version": "20.14.8.2",
+  "displayName": "Epic Fight - Invincible",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "invincible"
+   },
+   {
+    "id": "invincible"
+   },
+   {
+    "id": "invincible"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "assets_other:controllers": 3,
+   "lang": 3,
+   "models": 5,
+   "textures": 6,
+   "classes": 91,
+   "data_other": 2,
+   "data_other:capabilities": 8,
+   "data_other:skill_parameters": 2,
+   "mixin_json": 2,
+   "png_files": 1
+  },
+  "namespaces_data": [
+   "invincible"
+  ],
+  "namespaces_assets": [
+   "controlify",
+   "invincible"
+  ],
+  "total_entries": 156,
+  "error": null
+ },
+ {
+  "file": "epic-knights-1.20.1-forge-10.11.jar",
+  "size": 2913733,
+  "modId": "magistuarmory",
+  "version": "10.11",
+  "displayName": "Epic-Knights: Shields, Armor and Weapons",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"magistuarmory\""
+   },
+   {
+    "id": "\"magistuarmory\""
+   },
+   {
+    "id": "\"magistuarmory\""
+   },
+   {
+    "id": "\"magistuarmory\""
+   }
+  ],
+  "counts": {
+   "classes": 163,
+   "assets_other": 4,
+   "atlases": 5,
+   "blockstates": 3,
+   "lang": 8,
+   "models": 724,
+   "textures": 1552,
+   "data_other": 4,
+   "tags": 61,
+   "data_other:capabilities": 238,
+   "damage_types": 5,
+   "data_other:heraldry": 2,
+   "loot_tables": 11,
+   "recipes": 424,
+   "data_other:weapon_attributes": 229,
+   "access_transformer": 1
+  },
+  "namespaces_data": [
+   "forge",
+   "magistuarmory",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "magistuarmory",
+   "minecraft"
+  ],
+  "total_entries": 3474,
+  "error": null
+ },
+ {
+  "file": "epic_fight_avalon-20.12.6.4.jar",
+  "size": 645196,
+  "modId": "epic_fight_avalon",
+  "version": "20.12.6.4",
+  "displayName": "Epic fight - Avalon",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "epic_fight_avalon"
+   },
+   {
+    "id": "epic_fight_avalon"
+   },
+   {
+    "id": "epic_fight_avalon"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "assets_other:animmodels": 14,
+   "assets_other:item_skins": 2,
+   "lang": 3,
+   "models": 3,
+   "textures": 23,
+   "classes": 98,
+   "mixin_json": 2
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "epic_fight_avalon"
+  ],
+  "total_entries": 194,
+  "error": null
+ },
+ {
+  "file": "epicfight-extra-1.2-mc1.20.1-forge-all.jar",
+  "size": 23720352,
+  "modId": "epicfightx",
+  "version": "1.2",
+  "displayName": "Epic Fight Extra",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"epicfightx\""
+   },
+   {
+    "id": "\"epicfightx\""
+   },
+   {
+    "id": "\"epicfightx\""
+   },
+   {
+    "id": "\"epicfightx\""
+   },
+   {
+    "id": "\"epicfightx\""
+   }
+  ],
+  "counts": {
+   "assets_other": 5,
+   "assets_other:animmodels": 891,
+   "assets_other:item_skins": 11,
+   "models": 18,
+   "textures": 57,
+   "lang": 3,
+   "particles": 8,
+   "sounds": 46,
+   "classes": 95,
+   "data_other": 3,
+   "data_other:capabilities": 9,
+   "data_other:skill_parameters": 8,
+   "recipes": 2,
+   "mixin_json": 1,
+   "png_files": 41
+  },
+  "namespaces_data": [
+   "epicfight",
+   "epicfightx"
+  ],
+  "namespaces_assets": [
+   "epicfight",
+   "epicfightx",
+   "minecraft"
+  ],
+  "total_entries": 1356,
+  "error": null
+ },
+ {
+  "file": "epicfight-skilltree-forge-20.2.7-1.20.1.jar",
+  "size": 326280,
+  "modId": "epicskills",
+  "version": "20.2.7",
+  "displayName": "Epic Fight: Skill Tree",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "epicskills"
+   },
+   {
+    "id": "epicskills"
+   }
+  ],
+  "counts": {
+   "assets_other": 4,
+   "assets_other:controllers": 3,
+   "lang": 2,
+   "models": 3,
+   "sounds": 4,
+   "textures": 41,
+   "classes": 72,
+   "data_other": 3,
+   "data_other:epicskills": 7,
+   "data_other:loot_modifiers": 4,
+   "tags": 3,
+   "png_files": 1,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "epicskills",
+   "forge"
+  ],
+  "namespaces_assets": [
+   "controlify",
+   "epicskills"
+  ],
+  "total_entries": 188,
+  "error": null
+ },
+ {
+  "file": "epicfight_arachne-1.0.0.jar",
+  "size": 7338704,
+  "modId": "epicfight_arachne",
+  "version": "1.0.0",
+  "displayName": "EpicFight-Arachne",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"epicfight_arachne\""
+   },
+   {
+    "id": "\"epicfight_arachne\""
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "assets_other:animmodels": 23,
+   "lang": 3,
+   "models": 4,
+   "sounds": 2,
+   "textures": 11,
+   "data_other": 3,
+   "dimensions": 2,
+   "data_other:dimension_type": 2,
+   "worldgen": 5,
+   "tags": 3,
+   "mixin_json": 1,
+   "classes": 32
+  },
+  "namespaces_data": [
+   "epicfight_arachne",
+   "forge"
+  ],
+  "namespaces_assets": [
+   "epicfight_arachne"
+  ],
+  "total_entries": 484,
+  "error": null
+ },
+ {
+  "file": "epicfight_leonidas-1.0.1.jar",
+  "size": 8366555,
+  "modId": "epicfight_leonidas",
+  "version": "1.0.1",
+  "displayName": "EpicFight-Leonidas",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"epicfight_leonidas\""
+   },
+   {
+    "id": "\"epicfight_leonidas\""
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "assets_other:animmodels": 34,
+   "lang": 3,
+   "models": 4,
+   "sounds": 2,
+   "textures": 9,
+   "data_other": 3,
+   "dimensions": 2,
+   "data_other:dimension_type": 2,
+   "worldgen": 5,
+   "tags": 3,
+   "mixin_json": 1,
+   "classes": 29
+  },
+  "namespaces_data": [
+   "epicfight_leonidas",
+   "forge"
+  ],
+  "namespaces_assets": [
+   "epicfight_leonidas"
+  ],
+  "total_entries": 489,
+  "error": null
+ },
+ {
+  "file": "expandability-9.0.4.jar",
+  "size": 80765,
+  "modId": "expandability",
+  "version": "9.0.4",
+  "displayName": "ExpandAbility",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "expandability"
+   },
+   {
+    "id": "expandability"
+   }
+  ],
+  "counts": {
+   "classes": 27,
+   "mixin_json": 2,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 55,
+  "error": null
+ },
+ {
+  "file": "explorerscompass-edited-1.20.1-1.4.0-forge.jar",
+  "size": 186196,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "explorerscompass"
+   },
+   {
+    "id": "explorerscompass"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 10,
+   "models": 41,
+   "textures": 40,
+   "classes": 41,
+   "data_other": 3,
+   "data_other:advancements": 4,
+   "recipes": 4,
+   "tags": 3,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "explorerscompass",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "explorerscompass"
+  ],
+  "total_entries": 169,
+  "error": null
+ },
+ {
+  "file": "extrasounds-1.5.4+1.20.1-forge.jar",
+  "size": 534488,
+  "modId": "extrasounds",
+  "version": "1.5.2",
+  "displayName": "ExtraSounds Next",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "extrasounds"
+   },
+   {
+    "id": "extrasounds"
+   }
+  ],
+  "counts": {
+   "assets_other": 5,
+   "lang": 6,
+   "sounds": 3,
+   "textures": 8,
+   "access_transformer": 5,
+   "classes": 73,
+   "mixin_json": 1,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "extrasounds"
+  ],
+  "total_entries": 142,
+  "error": null
+ },
+ {
+  "file": "falchionmoveset-20.14.0.jar",
+  "size": 127553,
+  "modId": "falchionmoveset",
+  "version": "20.14.0",
+  "displayName": "falchion moveset",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "falchionmoveset"
+   },
+   {
+    "id": "falchionmoveset"
+   },
+   {
+    "id": "falchionmoveset"
+   }
+  ],
+  "counts": {
+   "assets_other": 4,
+   "assets_other:item_skins": 16,
+   "models": 8,
+   "assets_other:animmodels": 19,
+   "lang": 3,
+   "textures": 5,
+   "classes": 5,
+   "data_other": 4,
+   "data_other:capabilities": 18,
+   "data_other:skill_parameters": 2
+  },
+  "namespaces_data": [
+   "dungeons_gear",
+   "falchionmoveset",
+   "magistuarmory"
+  ],
+  "namespaces_assets": [
+   "dungeons_gear",
+   "falchionmoveset",
+   "magistuarmory"
+  ],
+  "total_entries": 95,
+  "error": null
+ },
+ {
+  "file": "fancymenu_forge_3.8.1_MC_1.20.1.jar",
+  "size": 4472193,
+  "modId": "fancymenu",
+  "version": "3.8.1",
+  "displayName": "FancyMenu",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "fancymenu"
+   },
+   {
+    "id": "fancymenu"
+   },
+   {
+    "id": "fancymenu"
+   },
+   {
+    "id": "fancymenu"
+   },
+   {
+    "id": "fancymenu"
+   },
+   {
+    "id": "fancymenu"
+   },
+   {
+    "id": "fancymenu"
+   },
+   {
+    "id": "fancymenu"
+   },
+   {
+    "id": "fancymenu"
+   },
+   {
+    "id": "fancymenu"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "lang": 9,
+   "assets_other:metadata": 2,
+   "textures": 130,
+   "assets_other:themes": 5,
+   "assets_other:web": 3,
+   "classes": 1351,
+   "access_transformer": 1,
+   "mixin_json": 2,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "fancymenu"
+  ],
+  "total_entries": 1746,
+  "error": null
+ },
+ {
+  "file": "fancytoasts-forge-1.20.1-1.4.7.jar",
+  "size": 378003,
+  "modId": "fancytoasts",
+  "version": "1.4.7",
+  "displayName": "FancyToasts",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"fancytoasts\""
+   },
+   {
+    "id": "\"fancytoasts\""
+   }
+  ],
+  "counts": {
+   "license_file": 1,
+   "assets_other": 3,
+   "lang": 9,
+   "textures": 14,
+   "png_files": 1,
+   "mixin_json": 1,
+   "classes": 130
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "fancytoasts"
+  ],
+  "total_entries": 192,
+  "error": null
+ },
+ {
+  "file": "fantasy_armor-forge-1.2.4-1.20.1.jar",
+  "size": 544856,
+  "modId": "fantasy_armor",
+  "version": "1.2.4-1.20.1",
+  "displayName": "Fantasy Armor",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "fantasy_armor"
+   },
+   {
+    "id": "fantasy_armor"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "assets_other:geo": 30,
+   "lang": 6,
+   "models": 235,
+   "textures": 295,
+   "data_other": 2,
+   "recipes": 118,
+   "png_files": 1,
+   "classes": 53
+  },
+  "namespaces_data": [
+   "fantasy_armor"
+  ],
+  "namespaces_assets": [
+   "fantasy_armor"
+  ],
+  "total_entries": 755,
+  "error": null
+ },
+ {
+  "file": "fast_tpa-forge1.20.1-1.3.0.jar",
+  "size": 30707,
+  "modId": "fast_tpa",
+  "version": "1.3.0",
+  "displayName": "Fast TPA",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "fast_tpa"
+   },
+   {
+    "id": "fast_tpa"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 3,
+   "classes": 13,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "fast_tpa"
+  ],
+  "total_entries": 34,
+  "error": null
+ },
+ {
+  "file": "fdlib-1.0.9-1.20.1.jar",
+  "size": 1647611,
+  "modId": "fdlib",
+  "version": "1.0.9",
+  "displayName": "FDLib",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "fdlib"
+   },
+   {
+    "id": "fdlib"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "assets_other:bedrock": 5,
+   "blockstates": 2,
+   "lang": 2,
+   "particles": 3,
+   "assets_other:shaders": 17,
+   "textures": 14,
+   "classes": 558,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "fdlib"
+  ],
+  "total_entries": 718,
+  "error": null
+ },
+ {
+  "file": "ferritecore-6.0.1-forge.jar",
+  "size": 123034,
+  "modId": "ferritecore",
+  "version": "${file.jarVersion}",
+  "displayName": "Ferrite Core",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "ferritecore"
+   },
+   {
+    "id": "ferritecore"
+   }
+  ],
+  "counts": {
+   "classes": 81,
+   "mixin_json": 8,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 127,
+  "error": null
+ },
+ {
+  "file": "flerovium-forge-1.20.1-1.2.18-all.jar",
+  "size": 253961,
+  "modId": "flerovium",
+  "version": "1.2.18",
+  "displayName": "Flerovium",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "flerovium"
+   },
+   {
+    "id": "flerovium"
+   },
+   {
+    "id": "flerovium"
+   }
+  ],
+  "counts": {
+   "classes": 37,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 61,
+  "error": null
+ },
+ {
+  "file": "fluid-tick-structure-processor-0.1.0.dirty-forge-1.20.1.jar",
+  "size": 37448,
+  "modId": "fluid_tick_structure_processor",
+  "version": "0.1.0.dirty",
+  "displayName": "FluidTickStructureProcessor",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "fluid_tick_structure_processor"
+   },
+   {
+    "id": "fluid_tick_structure_processor"
+   }
+  ],
+  "counts": {
+   "png_files": 1,
+   "mixin_json": 2,
+   "classes": 19
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 43,
+  "error": null
+ },
+ {
+  "file": "ftb-essentials-forge-2001.2.4.jar",
+  "size": 157732,
+  "modId": "ftbessentials",
+  "version": "2001.2.4",
+  "displayName": "FTB Essentials",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "ftbessentials"
+   },
+   {
+    "id": "ftbessentials"
+   },
+   {
+    "id": "ftbessentials"
+   },
+   {
+    "id": "ftbessentials"
+   },
+   {
+    "id": "ftbessentials"
+   }
+  ],
+  "counts": {
+   "classes": 64,
+   "assets_other": 3,
+   "lang": 2,
+   "data_other": 2,
+   "tags": 6,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "ftbessentials"
+  ],
+  "namespaces_assets": [
+   "ftbessentials"
+  ],
+  "total_entries": 101,
+  "error": null
+ },
+ {
+  "file": "ftb-library-forge-2001.2.12.jar",
+  "size": 780523,
+  "modId": "ftblibrary",
+  "version": "2001.2.12",
+  "displayName": "FTB Library",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "ftblibrary"
+   },
+   {
+    "id": "ftblibrary"
+   },
+   {
+    "id": "ftblibrary"
+   },
+   {
+    "id": "ftblibrary"
+   }
+  ],
+  "counts": {
+   "classes": 318,
+   "assets_other": 5,
+   "lang": 7,
+   "models": 3,
+   "textures": 116,
+   "atlases": 2,
+   "mixin_json": 1,
+   "access_transformer": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "ftblibrary",
+   "minecraft"
+  ],
+  "total_entries": 489,
+  "error": null
+ },
+ {
+  "file": "ftb-quests-forge-2001.4.21.jar",
+  "size": 1254018,
+  "modId": "ftbquests",
+  "version": "2001.4.21",
+  "displayName": "FTB Quests",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "ftbquests"
+   },
+   {
+    "id": "ftbquests"
+   },
+   {
+    "id": "ftbquests"
+   },
+   {
+    "id": "ftbquests"
+   },
+   {
+    "id": "ftbquests"
+   }
+  ],
+  "counts": {
+   "data_other": 3,
+   "loot_tables": 7,
+   "tags": 10,
+   "recipes": 8,
+   "assets_other": 5,
+   "models": 23,
+   "lang": 7,
+   "textures": 153,
+   "blockstates": 11,
+   "atlases": 2,
+   "classes": 389
+  },
+  "namespaces_data": [
+   "ftbquests",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "ftbquests",
+   "minecraft"
+  ],
+  "total_entries": 652,
+  "error": null
+ },
+ {
+  "file": "ftb-teams-forge-2001.3.2.jar",
+  "size": 252579,
+  "modId": "ftbteams",
+  "version": "2001.3.2",
+  "displayName": "FTB Teams",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "ftbteams"
+   },
+   {
+    "id": "ftbteams"
+   },
+   {
+    "id": "ftbteams"
+   },
+   {
+    "id": "ftbteams"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "textures": 14,
+   "lang": 6,
+   "classes": 122
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "ftbteams"
+  ],
+  "total_entries": 164,
+  "error": null
+ },
+ {
+  "file": "ftb-xmod-compat-forge-2.1.3.jar",
+  "size": 129725,
+  "modId": "ftbxmodcompat",
+  "version": "2.1.3",
+  "displayName": "FTB XMod Compat",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "ftbxmodcompat"
+   },
+   {
+    "id": "ftbxmodcompat"
+   },
+   {
+    "id": "ftbxmodcompat"
+   },
+   {
+    "id": "ftbxmodcompat"
+   },
+   {
+    "id": "ftbxmodcompat"
+   },
+   {
+    "id": "ftbxmodcompat"
+   },
+   {
+    "id": "ftbxmodcompat"
+   },
+   {
+    "id": "ftbxmodcompat"
+   },
+   {
+    "id": "ftbxmodcompat"
+   },
+   {
+    "id": "ftbxmodcompat"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 2,
+   "classes": 83
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "ftbxmodcompat"
+  ],
+  "total_entries": 127,
+  "error": null
+ },
+ {
+  "file": "geckolib-forge-1.20.1-4.8.3.jar",
+  "size": 1039046,
+  "modId": "geckolib",
+  "version": "4.8.3",
+  "displayName": "GeckoLib 4",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "geckolib"
+   },
+   {
+    "id": "geckolib"
+   },
+   {
+    "id": "geckolib"
+   }
+  ],
+  "counts": {
+   "license_file": 1,
+   "assets_other": 3,
+   "assets_other:animations": 21,
+   "blockstates": 3,
+   "assets_other:geo": 21,
+   "lang": 2,
+   "models": 26,
+   "sounds": 2,
+   "textures": 38,
+   "mixin_json": 1,
+   "png_files": 1,
+   "classes": 261
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "geckolib"
+  ],
+  "total_entries": 444,
+  "error": null,
+  "license_file_head": "MIT License  Copyright (c) 2023 GeckoThePecko  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to dea"
+ },
+ {
+  "file": "globalshaderpackproperties-1.1.0-all.jar",
+  "size": 697968,
+  "modId": "globalshaderpackproperties",
+  "version": "1.1.0",
+  "displayName": "Global Shaderpack Properties",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"globalshaderpackproperties\""
+   },
+   {
+    "id": "\"globalshaderpackproperties\""
+   }
+  ],
+  "counts": {
+   "classes": 4,
+   "mixin_json": 1,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 18,
+  "error": null
+ },
+ {
+  "file": "gnetum-2.4.3.jar",
+  "size": 725063,
+  "modId": "gnetum",
+  "version": "2.4.3",
+  "displayName": "Gnetum",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "gnetum"
+   },
+   {
+    "id": "gnetum"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "assets_other:icons": 4,
+   "lang": 2,
+   "mixin_json": 2,
+   "png_files": 1,
+   "classes": 49
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "gnetum"
+  ],
+  "total_entries": 81,
+  "error": null
+ },
+ {
+  "file": "immersive_optimization-forge-1.20.1-0.1.4.jar",
+  "size": 52117,
+  "modId": "immersive_optimization",
+  "version": "0.1.4",
+  "displayName": "Immersive Optimization",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "immersive_optimization"
+   },
+   {
+    "id": "immersive_optimization"
+   }
+  ],
+  "counts": {
+   "license_file": 1,
+   "png_files": 1,
+   "mixin_json": 1,
+   "classes": 19
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 33,
+  "error": null
+ },
+ {
+  "file": "incontrol-1.20-9.4.6.jar",
+  "size": 361894,
+  "modId": "incontrol",
+  "version": "${file.jarVersion}",
+  "displayName": "InControl",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "incontrol"
+   },
+   {
+    "id": "incontrol"
+   }
+  ],
+  "counts": {
+   "classes": 152,
+   "data_other": 2,
+   "tags": 3
+  },
+  "namespaces_data": [
+   "incontrol"
+  ],
+  "namespaces_assets": [],
+  "total_entries": 179,
+  "error": null
+ },
+ {
+  "file": "indestructible-20.13.0.jar",
+  "size": 264932,
+  "modId": "indestructible",
+  "version": "20.13.0",
+  "displayName": "Indestructible",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "indestructible"
+   },
+   {
+    "id": "indestructible"
+   },
+   {
+    "id": "indestructible"
+   },
+   {
+    "id": "indestructible"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "assets_other:animmodels": 30,
+   "textures": 5,
+   "classes": 78,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "indestructible"
+  ],
+  "total_entries": 149,
+  "error": null
+ },
+ {
+  "file": "irons_spellbooks-1.20.1-3.15.4.jar",
+  "size": 15144197,
+  "modId": "irons_spellbooks",
+  "version": "1.20.1-3.15.4",
+  "displayName": "Iron's Spells 'n Spellbooks",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "irons_spellbooks"
+   },
+   {
+    "id": "irons_spellbooks"
+   },
+   {
+    "id": "irons_spellbooks"
+   },
+   {
+    "id": "irons_spellbooks"
+   },
+   {
+    "id": "irons_spellbooks"
+   }
+  ],
+  "counts": {
+   "assets_other": 6,
+   "models": 426,
+   "textures": 934,
+   "assets_other:animations": 11,
+   "blockstates": 28,
+   "assets_other:geo": 39,
+   "lang": 16,
+   "particles": 29,
+   "assets_other:patchouli_books": 62,
+   "assets_other:player_animation": 4,
+   "sounds": 265,
+   "atlases": 2,
+   "png_files": 6,
+   "data_other": 8,
+   "tags": 151,
+   "data_other:loot_modifiers": 18,
+   "advancements": 46,
+   "data_other:advancements": 32,
+   "data_other:affixes": 11,
+   "data_other:curios": 7,
+   "damage_types": 15,
+   "dimensions": 2,
+   "data_other:dimension_type": 2,
+   "data_other:forge": 4,
+   "data_other:gems": 14,
+   "data_other:irons_jewelry": 22,
+   "data_other:irons_spellbooks": 16,
+   "data_other:jukebox_song": 4,
+   "loot_tables": 134,
+   "data_other:neoforge": 3,
+   "data_other:patchouli_books": 3,
+   "recipes": 265,
+   "data_other:rs_pieces_spawn_counts": 14,
+   "data_other:rs_pool_additions": 24,
+   "data_other:structures": 272,
+   "data_other:weapon_attributes": 20,
+   "worldgen": 102,
+   "data_other:materials": 24,
+   "classes": 1176,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "curios",
+   "forge",
+   "irons_jewelry",
+   "irons_spellbooks",
+   "minecraft",
+   "neoforge",
+   "tetra"
+  ],
+  "namespaces_assets": [
+   "apotheosis",
+   "curios",
+   "irons_spellbooks",
+   "minecraft"
+  ],
+  "total_entries": 4404,
+  "error": null
+ },
+ {
+  "file": "iss_scroll_description-1.0.0.jar",
+  "size": 5945,
+  "modId": "iss_scroll_description",
+  "version": "1.0.0",
+  "displayName": "ISS-Scroll-Description",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"iss_scroll_description\""
+   },
+   {
+    "id": "\"iss_scroll_description\""
+   }
+  ],
+  "counts": {
+   "mixin_json": 1,
+   "classes": 2
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 12,
+  "error": null
+ },
+ {
+  "file": "jecharacters-1.20.1-forge-4.6.3.jar",
+  "size": 267125,
+  "modId": "jecharacters",
+  "version": "4.6.3",
+  "displayName": "Just Enough Characters",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [],
+  "counts": {
+   "assets_other": 2,
+   "lang": 4,
+   "mixin_json": 1,
+   "classes": 86
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "jecharacters"
+  ],
+  "total_entries": 118,
+  "error": null
+ },
+ {
+  "file": "jei-1.20.1-forge-15.20.0.130.jar",
+  "size": 1409705,
+  "modId": "jei",
+  "version": "15.20.0.130",
+  "displayName": "Just Enough Items",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "jei"
+   },
+   {
+    "id": "jei"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "atlases": 2,
+   "lang": 29,
+   "textures": 52,
+   "png_files": 1,
+   "classes": 889
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "jei"
+  ],
+  "total_entries": 1117,
+  "error": null
+ },
+ {
+  "file": "killcam-1.0.3.jar",
+  "size": 141468,
+  "modId": "killcam",
+  "version": "1.0.3",
+  "displayName": "KillCam",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"killcam\""
+   },
+   {
+    "id": "\"killcam\""
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "sounds": 2,
+   "textures": 3,
+   "mixin_json": 1,
+   "png_files": 1,
+   "classes": 25
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "killcam"
+  ],
+  "total_entries": 51,
+  "error": null
+ },
+ {
+  "file": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+  "size": 625185,
+  "modId": "konkrete",
+  "version": "1.8.0",
+  "displayName": "Konkrete",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "konkrete"
+   },
+   {
+    "id": "konkrete"
+   }
+  ],
+  "counts": {
+   "assets_other": 4,
+   "assets_other:animations": 25,
+   "assets_other:filechooser": 4,
+   "assets_other:konkretelocals": 5,
+   "classes": 399,
+   "mixin_json": 2
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "keksuccino"
+  ],
+  "total_entries": 499,
+  "error": null
+ },
+ {
+  "file": "kotlinforforge-4.12.0-all.jar",
+  "size": 7442998,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": null,
+  "deps": [],
+  "counts": {
+   "classes": 4314
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 4528,
+  "error": null
+ },
+ {
+  "file": "lang_amend-forge1.20.1-1.0.0-all.jar",
+  "size": 638710,
+  "modId": "lang_amend",
+  "version": "1.0.0",
+  "displayName": "Language Amend",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"lang_amend\""
+   },
+   {
+    "id": "\"lang_amend\""
+   }
+  ],
+  "counts": {
+   "classes": 4,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 17,
+  "error": null
+ },
+ {
+  "file": "lazyyyyy-lexforge-core-0.14.19.jar",
+  "size": 2639494,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": null,
+  "deps": [],
+  "counts": {
+   "classes": 87
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 132,
+  "error": null
+ },
+ {
+  "file": "limitedchunks-1.20.1-4.1.jar",
+  "size": 16405,
+  "modId": "limitedchunks",
+  "version": "1.8",
+  "displayName": "Limited Chunkloading",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "limitedchunks"
+   },
+   {
+    "id": "limitedchunks"
+   },
+   {
+    "id": "limitedchunks"
+   }
+  ],
+  "counts": {
+   "classes": 6,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 16,
+  "error": null
+ },
+ {
+  "file": "lionfishapi-2.7.jar",
+  "size": 122522,
+  "modId": "lionfishapi",
+  "version": "2.7",
+  "displayName": "LionfishAPI",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "lionfishapi"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 2,
+   "classes": 59,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "lionfishapi"
+  ],
+  "total_entries": 93,
+  "error": null
+ },
+ {
+  "file": "lithostitched-forge-1.20.1-1.4.11.jar",
+  "size": 476347,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "lithostitched"
+   },
+   {
+    "id": "lithostitched"
+   }
+  ],
+  "counts": {
+   "license_file": 1,
+   "data_other": 2,
+   "data_other:lithostitched": 3,
+   "tags": 4,
+   "worldgen": 12,
+   "classes": 163,
+   "access_transformer": 1,
+   "mixin_json": 2,
+   "png_files": 1,
+   "nbt_files": 20
+  },
+  "namespaces_data": [
+   "lithostitched"
+  ],
+  "namespaces_assets": [],
+  "total_entries": 258,
+  "error": null
+ },
+ {
+  "file": "lootr-forge-1.20-0.7.35.94.jar",
+  "size": 463485,
+  "modId": "lootr",
+  "version": "0.7.35.94",
+  "displayName": "Lootr",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "Lootr"
+   },
+   {
+    "id": "Lootr"
+   }
+  ],
+  "counts": {
+   "classes": 100,
+   "assets_other": 3,
+   "blockstates": 7,
+   "lang": 33,
+   "models": 25,
+   "textures": 31,
+   "atlases": 4,
+   "data_other": 5,
+   "tags": 36,
+   "data_other:advancements": 11,
+   "loot_tables": 11,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "forge",
+   "ftbchunks",
+   "lootr",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "lootr",
+   "minecraft"
+  ],
+  "total_entries": 311,
+  "error": null
+ },
+ {
+  "file": "lost_aether_content-1.20.1-1.2.3.jar",
+  "size": 20264145,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "lost_aether_content"
+   },
+   {
+    "id": "lost_aether_content"
+   },
+   {
+    "id": "lost_aether_content"
+   },
+   {
+    "id": "lost_aether_content"
+   }
+  ],
+  "counts": {
+   "classes": 129,
+   "assets_other": 4,
+   "blockstates": 22,
+   "assets_other:classic_pack": 50,
+   "lang": 23,
+   "models": 93,
+   "particles": 2,
+   "sounds": 54,
+   "textures": 77,
+   "atlases": 2,
+   "png_files": 2,
+   "data_other": 5,
+   "tags": 69,
+   "data_other:loot_modifiers": 5,
+   "data_other:advancements": 27,
+   "data_other:forge": 3,
+   "loot_tables": 28,
+   "recipes": 20,
+   "data_other:structures": 4,
+   "data_other:trim_pattern": 2,
+   "worldgen": 10,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "aether",
+   "forge",
+   "lost_aether_content",
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "lost_aether_content",
+   "minecraft"
+  ],
+  "total_entries": 680,
+  "error": null
+ },
+ {
+  "file": "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+  "size": 37178,
+  "modId": "melody",
+  "version": "1.0.2",
+  "displayName": "Melody",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "melody"
+   },
+   {
+    "id": "melody"
+   }
+  ],
+  "counts": {
+   "classes": 22,
+   "mixin_json": 2,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 47,
+  "error": null
+ },
+ {
+  "file": "mimic-1.0.5.jar",
+  "size": 6409566,
+  "modId": "mimic",
+  "version": "1.0.5",
+  "displayName": "The Mimic",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"mimic\""
+   },
+   {
+    "id": "\"mimic\""
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "assets_other:animmodels": 15,
+   "lang": 3,
+   "models": 5,
+   "sounds": 4,
+   "textures": 17,
+   "data_other": 3,
+   "tags": 3,
+   "dimensions": 2,
+   "data_other:dimension_type": 2,
+   "worldgen": 5,
+   "mixin_json": 1,
+   "classes": 41
+  },
+  "namespaces_data": [
+   "forge",
+   "mimic"
+  ],
+  "namespaces_assets": [
+   "mimic"
+  ],
+  "total_entries": 497,
+  "error": null
+ },
+ {
+  "file": "mixin-booster-0.1.3+1.20.1.jar",
+  "size": 1312078,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": null,
+  "deps": [],
+  "counts": {
+   "classes": 8
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 19,
+  "error": null
+ },
+ {
+  "file": "modernfix-forge-5.26.2+mc1.20.1.jar",
+  "size": 826829,
+  "modId": "modernfix",
+  "version": "5.26.2+mc1.20.1",
+  "displayName": "ModernFix",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "modernfix"
+   },
+   {
+    "id": "modernfix"
+   },
+   {
+    "id": "modernfix"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 10,
+   "png_files": 1,
+   "mixin_json": 1,
+   "classes": 315
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "modernfix"
+  ],
+  "total_entries": 466,
+  "error": null
+ },
+ {
+  "file": "moonlight-1.20-2.16.30-forge.jar",
+  "size": 1389600,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "moonlight"
+   },
+   {
+    "id": "moonlight"
+   }
+  ],
+  "counts": {
+   "classes": 505,
+   "assets_other": 2,
+   "atlases": 2,
+   "lang": 12,
+   "models": 3,
+   "assets_other:moonlight": 2,
+   "assets_other:shaders": 6,
+   "textures": 29,
+   "data_other": 3,
+   "data_other:moonlight": 28,
+   "data_other:color_sets": 6,
+   "png_files": 1,
+   "mixin_json": 2
+  },
+  "namespaces_data": [
+   "minecraft",
+   "moonlight"
+  ],
+  "namespaces_assets": [
+   "moonlight"
+  ],
+  "total_entries": 685,
+  "error": null
+ },
+ {
+  "file": "mowziesmobs-1.8.2.jar",
+  "size": 36033850,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "mowziesmobs"
+   },
+   {
+    "id": "mowziesmobs"
+   },
+   {
+    "id": "mowziesmobs"
+   }
+  ],
+  "counts": {
+   "classes": 794,
+   "assets_other": 3,
+   "assets_other:animations": 15,
+   "blockstates": 10,
+   "assets_other:geo": 25,
+   "lang": 14,
+   "models": 101,
+   "particles": 37,
+   "sounds": 273,
+   "textures": 197,
+   "png_files": 1,
+   "data_other": 5,
+   "tags": 80,
+   "advancements": 2,
+   "data_other:advancements": 17,
+   "data_other:forge": 3,
+   "loot_tables": 30,
+   "recipes": 13,
+   "data_other:structures": 115,
+   "worldgen": 61,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "c",
+   "forge",
+   "minecraft",
+   "mowziesmobs"
+  ],
+  "namespaces_assets": [
+   "mowziesmobs"
+  ],
+  "total_entries": 1888,
+  "error": null
+ },
+ {
+  "file": "multiplayer_boss_fight-forge1.20.1-1.0.2.jar",
+  "size": 18833,
+  "modId": "multiplayer_boss_fight",
+  "version": "1.0.2",
+  "displayName": "Multiplayer Boss Attribute Modifier",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"multiplayer_boss_fight\""
+   },
+   {
+    "id": "\"multiplayer_boss_fight\""
+   }
+  ],
+  "counts": {
+   "classes": 7,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 17,
+  "error": null
+ },
+ {
+  "file": "noworldgenwarning-1.0.1.jar",
+  "size": 5349,
+  "modId": "noworldgenwarning",
+  "version": "1.0.1",
+  "displayName": "NoWorldgenWarning",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"noworldgenwarning\""
+   },
+   {
+    "id": "\"noworldgenwarning\""
+   }
+  ],
+  "counts": {
+   "classes": 2,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 13,
+  "error": null
+ },
+ {
+  "file": "oculus-mc1.20.1-1.8.0.jar",
+  "size": 2851119,
+  "modId": "oculus",
+  "version": "1.8.0",
+  "displayName": "Oculus",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "oculus"
+   },
+   {
+    "id": "oculus"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "lang": 30,
+   "textures": 3,
+   "classes": 1587,
+   "mixin_json": 14,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "iris"
+  ],
+  "total_entries": 1857,
+  "error": null
+ },
+ {
+  "file": "p1nero_bow-forge1.20.1-20.14.1.6.jar",
+  "size": 932621,
+  "modId": "p1nero_bow",
+  "version": "20.14.1.6",
+  "displayName": "P1nero's Epic Fight Bow",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"p1nero_bow\""
+   },
+   {
+    "id": "\"p1nero_bow\""
+   },
+   {
+    "id": "p1nero_bow"
+   },
+   {
+    "id": "p1nero_bow"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "assets_other:item_skins": 2,
+   "models": 9,
+   "assets_other:animmodels": 11,
+   "lang": 3,
+   "textures": 8,
+   "png_files": 1,
+   "classes": 18,
+   "data_other": 3,
+   "data_other:capabilities": 6,
+   "recipes": 2,
+   "data_other:skill_parameters": 2,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "minecraft",
+   "p1nero_bow"
+  ],
+  "namespaces_assets": [
+   "minecraft",
+   "p1nero_bow"
+  ],
+  "total_entries": 84,
+  "error": null
+ },
+ {
+  "file": "p1nero_ec-20.14.0.8.jar",
+  "size": 4075712,
+  "modId": "p1nero_ec",
+  "version": "20.14.0.8",
+  "displayName": "P1nero's Epic Cataclysm",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "p1nero_ec"
+   },
+   {
+    "id": "p1nero_ec"
+   },
+   {
+    "id": "p1nero_ec"
+   },
+   {
+    "id": "p1nero_ec"
+   }
+  ],
+  "counts": {
+   "assets_other": 5,
+   "assets_other:item_skins": 11,
+   "models": 3,
+   "assets_other:animmodels": 102,
+   "lang": 3,
+   "sounds": 2,
+   "textures": 15,
+   "classes": 92,
+   "data_other": 3,
+   "data_other:capabilities": 12,
+   "data_other:skill_parameters": 2,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "cataclysm",
+   "p1nero_ec"
+  ],
+  "namespaces_assets": [
+   "cataclysm",
+   "efn",
+   "p1nero_ec"
+  ],
+  "total_entries": 277,
+  "error": null
+ },
+ {
+  "file": "p1neros-dialogue-lib-2.3.0-mc1.20.1-forge.jar",
+  "size": 83337,
+  "modId": "p1nero_dl",
+  "version": "2.3.0",
+  "displayName": "P1nero's Dialogue Lib",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"p1nero_dl\""
+   },
+   {
+    "id": "\"p1nero_dl\""
+   }
+  ],
+  "counts": {
+   "classes": 44,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 73,
+  "error": null
+ },
+ {
+  "file": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+  "size": 188661,
+  "modId": "packetfixer",
+  "version": "3.3.2",
+  "displayName": "PacketFixer",
+  "license": "MIT",
+  "mc": [
+   "1.18",
+   "1.18.1",
+   "1.18.2",
+   "1.19",
+   "1.19.1",
+   "1.19.2",
+   "1.19.3",
+   "1.19.4",
+   "1.20",
+   "1.20.1",
+   "1.20.2",
+   "1.20.3",
+   "1.20.4"
+  ],
+  "loader": "fabric",
+  "deps": [
+   {
+    "id": "packetfixer"
+   },
+   {
+    "id": "packetfixer"
+   },
+   {
+    "id": "packetfixer"
+   },
+   {
+    "id": "packetfixer"
+   },
+   {
+    "id": "fabricloader",
+    "range": "*"
+   }
+  ],
+  "counts": {
+   "png_files": 1,
+   "classes": 177,
+   "mixin_json": 10
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 218,
+  "error": null
+ },
+ {
+  "file": "pbf1-1.1.2.jar",
+  "size": 5297745,
+  "modId": "pbf1",
+  "version": "1.1.2",
+  "displayName": "P1nero's Battle Field1",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"pbf1\""
+   },
+   {
+    "id": "\"pbf1\""
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 3,
+   "classes": 8,
+   "data_other": 2,
+   "dimensions": 2,
+   "data_other:dimension_type": 2,
+   "worldgen": 5,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "pbf1"
+  ],
+  "namespaces_assets": [
+   "pbf1"
+  ],
+  "total_entries": 55,
+  "error": null
+ },
+ {
+  "file": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+  "size": 181437,
+  "modId": "playeranimator",
+  "version": "1.0.2-rc1+1.20",
+  "displayName": "Player Animator",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "playeranimator"
+   }
+  ],
+  "counts": {
+   "mixin_json": 1,
+   "classes": 115
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 151,
+  "error": null
+ },
+ {
+  "file": "preloading-tricks-3.5.10.jar",
+  "size": 1781202,
+  "modId": "preloading_tricks",
+  "version": "3.5.10",
+  "displayName": "PreloadingTricks",
+  "license": "Apache License 2.0",
+  "mc": ">=1.20.1",
+  "loader": "fabric",
+  "deps": [
+   {
+    "id": "fabricloader",
+    "range": ">=0.18"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "mixin_json": 2,
+   "classes": 125
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "preloading_tricks"
+  ],
+  "total_entries": 207,
+  "error": null
+ },
+ {
+  "file": "quick-pack-forge-1.3.1+1.20.1-all.jar",
+  "size": 638976,
+  "modId": "quick_pack",
+  "version": "1.3.1",
+  "displayName": "quick-pack",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [],
+  "counts": {
+   "assets_other": 3,
+   "classes": 3,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "quick-pack"
+  ],
+  "total_entries": 20,
+  "error": null
+ },
+ {
+  "file": "radiantgear-forge-2.2.0+1.20.1.jar",
+  "size": 47170,
+  "modId": "radiantgear",
+  "version": "2.2.0+1.20.1",
+  "displayName": "Radiant Gear",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "radiantgear"
+   },
+   {
+    "id": "radiantgear"
+   },
+   {
+    "id": "radiantgear"
+   },
+   {
+    "id": "radiantgear"
+   }
+  ],
+  "counts": {
+   "license_file": 1,
+   "classes": 15,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 41,
+  "error": null,
+  "license_file_head": "Copyright (C) 2022 Illusive Soulworks  Radiant Gear is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Softwar"
+ },
+ {
+  "file": "rebind_narrator-1.20.1-forge-2025.12.23.jar",
+  "size": 214624,
+  "modId": "rebind_narrator",
+  "version": "2025.12.23",
+  "displayName": "Rebind Narrator",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "rebind_narrator"
+   }
+  ],
+  "counts": {
+   "classes": 9,
+   "mixin_json": 1,
+   "png_files": 2
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 28,
+  "error": null
+ },
+ {
+  "file": "resourcefulconfig-forge-1.20.1-2.1.3.jar",
+  "size": 136923,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "resourcefulconfig"
+   },
+   {
+    "id": "resourcefulconfig"
+   }
+  ],
+  "counts": {
+   "classes": 80
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 106,
+  "error": null
+ },
+ {
+  "file": "servercore-forge-1.5.2+1.20.1.jar",
+  "size": 1508496,
+  "modId": "servercore",
+  "version": "1.5.2+1.20.1",
+  "displayName": "ServerCore",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "servercore"
+   }
+  ],
+  "counts": {
+   "classes": 589,
+   "png_files": 1,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 706,
+  "error": null
+ },
+ {
+  "file": "smoothchunk-1.20.1-4.1.jar",
+  "size": 14249,
+  "modId": "smoothchunk",
+  "version": "${file.jarVersion}",
+  "displayName": "Smoothchunk mod",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "smoothchunk"
+   },
+   {
+    "id": "smoothchunk"
+   },
+   {
+    "id": "smoothchunk"
+   }
+  ],
+  "counts": {
+   "classes": 9,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 21,
+  "error": null
+ },
+ {
+  "file": "smsn-forge-1.4.1-1.20.1.jar",
+  "size": 132399,
+  "modId": "smsn",
+  "version": "1.4.1-1.20.1",
+  "displayName": "Save My Shit Network",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "smsn"
+   },
+   {
+    "id": "smsn"
+   },
+   {
+    "id": "smsn"
+   }
+  ],
+  "counts": {
+   "license_file": 1,
+   "classes": 94,
+   "assets_other": 2,
+   "lang": 4,
+   "mixin_json": 2,
+   "png_files": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "smsn"
+  ],
+  "total_entries": 172,
+  "error": null,
+  "license_file_head": "MIT License  Copyright (c) 2024 Gizmo  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the"
+ },
+ {
+  "file": "sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+  "size": 511601,
+  "modId": "sodiumdynamiclights",
+  "version": "1.0.9",
+  "displayName": "Sodium Dynamic Lights",
+  "license": null,
+  "mc": null,
+  "loader": "neoforge",
+  "deps": [
+   {
+    "id": "\"sodiumdynamiclights\""
+   },
+   {
+    "id": "\"sodiumdynamiclights\""
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "assets_other:dynamiclights": 34,
+   "lang": 21,
+   "textures": 2,
+   "classes": 44,
+   "mixin_json": 1,
+   "access_transformer": 3
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "sodiumdynamiclights"
+  ],
+  "total_entries": 134,
+  "error": null
+ },
+ {
+  "file": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+  "size": 206984,
+  "modId": "sound_physics_remastered",
+  "version": "1.20.1-1.5.1",
+  "displayName": "Sound Physics Remastered",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "sound_physics_remastered"
+   },
+   {
+    "id": "sound_physics_remastered"
+   },
+   {
+    "id": "sound_physics_remastered"
+   },
+   {
+    "id": "sound_physics_remastered"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 8,
+   "classes": 91,
+   "png_files": 1,
+   "access_transformer": 1,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "sound_physics_remastered"
+  ],
+  "total_entries": 136,
+  "error": null
+ },
+ {
+  "file": "spark-1.10.53-forge.jar",
+  "size": 3114590,
+  "modId": "spark",
+  "version": "1.10.53",
+  "displayName": "spark",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "spark"
+   }
+  ],
+  "counts": {
+   "classes": 1298
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 1429,
+  "error": null
+ },
+ {
+  "file": "spiral_tower_village-0.0.3.jar",
+  "size": 10661678,
+  "modId": "spiral_tower_village",
+  "version": "0.0.3",
+  "displayName": "Spiral Tower Village",
+  "license": "All-Rights-Reserved",
+  "mc": null,
+  "loader": "fabric",
+  "deps": [
+   {
+    "id": "fabric-api-base",
+    "range": "*"
+   }
+  ],
+  "counts": {
+   "data_other": 4,
+   "tags": 16,
+   "loot_tables": 52,
+   "structures": 137,
+   "data_other:structures": 137,
+   "worldgen": 92,
+   "classes": 1,
+   "png_files": 1
+  },
+  "namespaces_data": [
+   "c",
+   "forge",
+   "lios_outlandish_villages"
+  ],
+  "namespaces_assets": [],
+  "total_entries": 449,
+  "error": null
+ },
+ {
+  "file": "structure_gel-1.20.1-2.16.2.jar",
+  "size": 966028,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "structure_gel"
+   },
+   {
+    "id": "structure_gel"
+   }
+  ],
+  "counts": {
+   "classes": 325,
+   "assets_other": 3,
+   "models": 39,
+   "blockstates": 9,
+   "lang": 11,
+   "textures": 51,
+   "png_files": 2,
+   "data_other": 3,
+   "tags": 12,
+   "data_other:forge": 3,
+   "mixin_json": 2
+  },
+  "namespaces_data": [
+   "minecraft",
+   "structure_gel"
+  ],
+  "namespaces_assets": [
+   "minecraft",
+   "structure_gel"
+  ],
+  "total_entries": 544,
+  "error": null
+ },
+ {
+  "file": "structure_layout_optimizer-forge-1.0.11.jar",
+  "size": 246413,
+  "modId": "structure_layout_optimizer",
+  "version": "1.0.11",
+  "displayName": "Structure Layout Optimizer",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [],
+  "counts": {
+   "license_file": 1,
+   "assets_other": 2,
+   "lang": 2,
+   "access_transformer": 1,
+   "mixin_json": 1,
+   "png_files": 1,
+   "classes": 16
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "structure_layout_optimizer"
+  ],
+  "total_entries": 43,
+  "error": null
+ },
+ {
+  "file": "summoningrituals-forge-1.20.1-2.0.8.jar",
+  "size": 218380,
+  "modId": "summoningrituals",
+  "version": "1.20.1-2.0.8",
+  "displayName": "Summoning Rituals",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "summoningrituals"
+   },
+   {
+    "id": "summoningrituals"
+   },
+   {
+    "id": "summoningrituals"
+   },
+   {
+    "id": "summoningrituals"
+   },
+   {
+    "id": "summoningrituals"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "blockstates": 3,
+   "lang": 6,
+   "models": 9,
+   "textures": 7,
+   "classes": 118,
+   "data_other": 2,
+   "tags": 4,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "minecraft"
+  ],
+  "namespaces_assets": [
+   "summoningrituals"
+  ],
+  "total_entries": 205,
+  "error": null
+ },
+ {
+  "file": "super_golem-20.12.2.jar",
+  "size": 2168184,
+  "modId": "super_golem",
+  "version": "20.12.2",
+  "displayName": "Epic fight - Super golem",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "super_golem"
+   },
+   {
+    "id": "super_golem"
+   },
+   {
+    "id": "super_golem"
+   },
+   {
+    "id": "super_golem"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "assets_other:animmodels": 38,
+   "assets_other:item_skins": 2,
+   "lang": 3,
+   "models": 3,
+   "textures": 4,
+   "classes": 20,
+   "data_other": 2,
+   "data_other:capabilities": 3,
+   "recipes": 2,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "super_golem"
+  ],
+  "namespaces_assets": [
+   "super_golem"
+  ],
+  "total_entries": 99,
+  "error": null
+ },
+ {
+  "file": "super_warden-20.13.0.jar",
+  "size": 1089990,
+  "modId": "super_warden",
+  "version": "20.13.0",
+  "displayName": "Epic fight - Super Warden",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "super_warden"
+   },
+   {
+    "id": "super_warden"
+   },
+   {
+    "id": "super_warden"
+   },
+   {
+    "id": "super_warden"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "assets_other:animmodels": 25,
+   "classes": 16,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "super_warden"
+  ],
+  "total_entries": 63,
+  "error": null
+ },
+ {
+  "file": "supplementaries-1.20-3.1.43-forge.jar",
+  "size": 13667742,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "supplementaries"
+   },
+   {
+    "id": "supplementaries"
+   },
+   {
+    "id": "supplementaries"
+   },
+   {
+    "id": "supplementaries"
+   },
+   {
+    "id": "supplementaries"
+   }
+  ],
+  "counts": {
+   "classes": 1106,
+   "assets_other": 7,
+   "textures": 1214,
+   "blockstates": 237,
+   "models": 1721,
+   "assets_other:optifine": 2,
+   "fonts": 4,
+   "lang": 30,
+   "assets_other:mob_head_effects": 8,
+   "particles": 24,
+   "assets_other:shaders": 29,
+   "sounds": 129,
+   "data_other": 11,
+   "tags": 272,
+   "data_other:loot_modifiers": 8,
+   "data_other:moonlight": 169,
+   "data_other:advancements": 192,
+   "data_other:banner_pattern": 2,
+   "data_other:catchable_mobs_properties": 102,
+   "data_other:curios": 3,
+   "damage_types": 8,
+   "data_other:flute_songs": 30,
+   "data_other:forge": 5,
+   "data_other:hourglass_dusts": 13,
+   "loot_tables": 182,
+   "data_other:painting_variant": 2,
+   "recipes": 316,
+   "data_other:structures": 2,
+   "data_other:unused_songs": 12,
+   "data_other:weapon_attributes": 2,
+   "worldgen": 19,
+   "data_other:entities": 2,
+   "data_other:slots": 4,
+   "png_files": 9,
+   "mixin_json": 2
+  },
+  "namespaces_data": [
+   "create",
+   "curios",
+   "farmersdelight",
+   "forge",
+   "minecraft",
+   "neapolitan",
+   "quark",
+   "sereneseasons",
+   "supplementaries",
+   "trinkets"
+  ],
+  "namespaces_assets": [
+   "amendments",
+   "dynamictrees",
+   "minecraft",
+   "supplementaries",
+   "vslab_compat"
+  ],
+  "total_entries": 5980,
+  "error": null
+ },
+ {
+  "file": "sword_soaring-20.14.2.8-mc1.20.1-forge.jar",
+  "size": 17017922,
+  "modId": "sword_soaring",
+  "version": "20.14.2.8",
+  "displayName": "Epic Fight - Sword Soaring",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "sword_soaring"
+   },
+   {
+    "id": "sword_soaring"
+   },
+   {
+    "id": "sword_soaring"
+   },
+   {
+    "id": "sword_soaring"
+   }
+  ],
+  "counts": {
+   "assets_other": 5,
+   "assets_other:controllers": 3,
+   "textures": 59,
+   "assets_other:animmodels": 166,
+   "assets_other:item_skins": 2,
+   "lang": 5,
+   "models": 5,
+   "particles": 2,
+   "sounds": 6,
+   "data_other": 3,
+   "data_other:skin": 3,
+   "data_other:capabilities": 3,
+   "data_other:epicskills": 5,
+   "data_other:skill_parameters": 15,
+   "png_files": 1,
+   "classes": 155,
+   "mixin_json": 2
+  },
+  "namespaces_data": [
+   "armourers_workshop",
+   "sword_soaring"
+  ],
+  "namespaces_assets": [
+   "controlify",
+   "epicskills",
+   "sword_soaring"
+  ],
+  "total_entries": 502,
+  "error": null
+ },
+ {
+  "file": "tcr_bosses-1.1.10-all.jar",
+  "size": 1164785,
+  "modId": "tcr_bosses",
+  "version": "1.1.10",
+  "displayName": "TCR Bosses",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "tcr_bosses"
+   },
+   {
+    "id": "tcr_bosses"
+   },
+   {
+    "id": "tcr_bosses"
+   },
+   {
+    "id": "tcr_bosses"
+   },
+   {
+    "id": "tcr_bosses"
+   },
+   {
+    "id": "tcr_bosses"
+   }
+  ],
+  "counts": {
+   "assets_other": 6,
+   "assets_other:item_skins": 2,
+   "textures": 98,
+   "assets_other:animations": 3,
+   "assets_other:animmodels": 17,
+   "assets_other:geo": 3,
+   "lang": 3,
+   "classes": 88,
+   "data_other": 3,
+   "tags": 3,
+   "data_other:advanced_mobpatch": 13,
+   "loot_tables": 3,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "forge",
+   "tcr_bosses"
+  ],
+  "namespaces_assets": [
+   "aether",
+   "ba_bt",
+   "indestructible",
+   "magistuarmory",
+   "tcr_bosses"
+  ],
+  "total_entries": 293,
+  "error": null
+ },
+ {
+  "file": "tcrcore-2.7.14.jar",
+  "size": 38948219,
+  "modId": "tcrcore",
+  "version": "2.7.14",
+  "displayName": "TCR Core",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "tcrcore"
+   },
+   {
+    "id": "tcrcore"
+   },
+   {
+    "id": "tcrcore"
+   },
+   {
+    "id": "tcrcore"
+   },
+   {
+    "id": "tcrcore"
+   },
+   {
+    "id": "tcrcore"
+   },
+   {
+    "id": "tcrcore"
+   },
+   {
+    "id": "tcrcore"
+   },
+   {
+    "id": "tcrcore"
+   },
+   {
+    "id": "tcrcore"
+   },
+   {
+    "id": "tcrcore"
+   },
+   {
+    "id": "tcrcore"
+   },
+   {
+    "id": "tcrcore"
+   },
+   {
+    "id": "tcrcore"
+   },
+   {
+    "id": "tcrcore"
+   }
+  ],
+  "counts": {
+   "assets_other": 5,
+   "textures": 170,
+   "assets_other:animmodels": 28,
+   "assets_other:animations": 6,
+   "blockstates": 9,
+   "assets_other:geo": 6,
+   "assets_other:item_skins": 21,
+   "lang": 3,
+   "models": 95,
+   "assets_other:ponder": 2,
+   "sounds": 8,
+   "classes": 337,
+   "data_other": 7,
+   "data_other:advanced_mobpatch": 23,
+   "tags": 27,
+   "loot_tables": 35,
+   "data_other:advancements": 27,
+   "data_other:capabilities": 22,
+   "data_other:curios": 6,
+   "dimensions": 3,
+   "data_other:dimension_type": 3,
+   "data_other:epicskills": 5,
+   "recipes": 30,
+   "data_other:skill_parameters": 3,
+   "data_other:structures": 4,
+   "worldgen": 25,
+   "sound_files": 1,
+   "png_files": 410,
+   "nbt_files": 268,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "aether",
+   "irons_spellbooks",
+   "minecraft",
+   "quark",
+   "tcr_bosses",
+   "tcrcore"
+  ],
+  "namespaces_assets": [
+   "combat_evolution",
+   "efn",
+   "tcrcore"
+  ],
+  "total_entries": 3361,
+  "error": null
+ },
+ {
+  "file": "tcrmeshes-1.0.0.jar",
+  "size": 173664,
+  "modId": "tcrmeshes",
+  "version": "1.0.0",
+  "displayName": "TCRMeshes",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"tcrmeshes\""
+   },
+   {
+    "id": "\"tcrmeshes\""
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "assets_other:animmodels": 10,
+   "textures": 10,
+   "classes": 2,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "tcrmeshes"
+  ],
+  "total_entries": 32,
+  "error": null
+ },
+ {
+  "file": "tcrmodfilter-1.0.6.jar",
+  "size": 4548,
+  "modId": null,
+  "version": null,
+  "displayName": null,
+  "license": null,
+  "mc": null,
+  "loader": null,
+  "deps": [],
+  "counts": {
+   "classes": 2
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [],
+  "total_entries": 11,
+  "error": null
+ },
+ {
+  "file": "tectonic-forge-1.20.1-2.4.1.jar",
+  "size": 349125,
+  "modId": "tectonic",
+  "version": "2.4.1",
+  "displayName": "Tectonic",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "tectonic"
+   },
+   {
+    "id": "tectonic"
+   }
+  ],
+  "counts": {
+   "license_file": 1,
+   "assets_other": 2,
+   "lang": 2,
+   "classes": 13,
+   "png_files": 3,
+   "mixin_json": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "tectonic"
+  ],
+  "total_entries": 382,
+  "error": null
+ },
+ {
+  "file": "tlc_forge-1.0.3-R-1.20.X.jar",
+  "size": 713860,
+  "modId": "tlc",
+  "version": "1.0.2",
+  "displayName": "The Lost Castle",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "tlc"
+   },
+   {
+    "id": "tlc"
+   }
+  ],
+  "counts": {
+   "classes": 12,
+   "data_other": 2,
+   "loot_tables": 10,
+   "data_other:structures": 15,
+   "tags": 7,
+   "worldgen": 22,
+   "png_files": 1,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "tlc"
+  ],
+  "namespaces_assets": [],
+  "total_entries": 85,
+  "error": null
+ },
+ {
+  "file": "trek-B0.6.jar",
+  "size": 25458242,
+  "modId": "mr_trek",
+  "version": "1-B0.6",
+  "displayName": "Trek",
+  "license": "MIT",
+  "mc": null,
+  "loader": "fabric",
+  "deps": [
+   {
+    "id": "fabric-resource-loader-v0",
+    "range": "*"
+   }
+  ],
+  "counts": {
+   "png_files": 2,
+   "data_other": 3,
+   "structures": 1560,
+   "data_other:structures": 1560,
+   "tags": 152,
+   "worldgen": 674,
+   "loot_tables": 260
+  },
+  "namespaces_data": [
+   "minecraft",
+   "trek"
+  ],
+  "namespaces_assets": [],
+  "total_entries": 4217,
+  "error": null
+ },
+ {
+  "file": "tudigong-forge-1.20.1-1.3.5.jar",
+  "size": 269285,
+  "modId": "tudigong",
+  "version": "1.3.5",
+  "displayName": "Tu Di Gong",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"tudigong\""
+   },
+   {
+    "id": "\"tudigong\""
+   },
+   {
+    "id": "\"tudigong\""
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "blockstates": 2,
+   "lang": 5,
+   "models": 6,
+   "textures": 7,
+   "classes": 59,
+   "data_other": 2,
+   "data_other:advancements": 3,
+   "recipes": 3,
+   "png_files": 1,
+   "nbt_files": 1,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "tudigong"
+  ],
+  "namespaces_assets": [
+   "tudigong"
+  ],
+  "total_entries": 130,
+  "error": null
+ },
+ {
+  "file": "uniqueaccessories-1.3.3-forge-mc1.20.1.jar",
+  "size": 521352,
+  "modId": "uniqueaccessories",
+  "version": "1.3.3",
+  "displayName": "Unique Accessories",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "uniqueaccessories"
+   },
+   {
+    "id": "uniqueaccessories"
+   },
+   {
+    "id": "uniqueaccessories"
+   },
+   {
+    "id": "uniqueaccessories"
+   },
+   {
+    "id": "uniqueaccessories"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 3,
+   "models": 48,
+   "textures": 48,
+   "data_other": 4,
+   "tags": 10,
+   "data_other:loot_modifiers": 109,
+   "data_other:advancements": 10,
+   "data_other:curios": 7,
+   "loot_tables": 6,
+   "png_files": 1,
+   "classes": 132,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "curios",
+   "forge",
+   "uniqueaccessories"
+  ],
+  "namespaces_assets": [
+   "uniqueaccessories"
+  ],
+  "total_entries": 408,
+  "error": null
+ },
+ {
+  "file": "visual_keybinder-1.20.1 - 0.1.12.jar",
+  "size": 258438,
+  "modId": "visual_keybinder",
+  "version": "1.20.1 - 0.1.12",
+  "displayName": "Raw's Visual Keybinder",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "visual_keybinder"
+   },
+   {
+    "id": "visual_keybinder"
+   }
+  ],
+  "counts": {
+   "assets_other": 2,
+   "lang": 2,
+   "textures": 3,
+   "classes": 34,
+   "png_files": 1,
+   "mixin_json": 2
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "visual_keybinder"
+  ],
+  "total_entries": 57,
+  "error": null
+ },
+ {
+  "file": "waystones-forge-1.20.1-14.1.20.jar",
+  "size": 533738,
+  "modId": "waystones",
+  "version": "14.1.20",
+  "displayName": "Waystones",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "waystones"
+   },
+   {
+    "id": "waystones"
+   },
+   {
+    "id": "waystones"
+   }
+  ],
+  "counts": {
+   "license_file": 1,
+   "assets_other": 3,
+   "atlases": 2,
+   "textures": 33,
+   "blockstates": 26,
+   "lang": 23,
+   "models": 53,
+   "data_other": 4,
+   "tags": 32,
+   "data_other:pool_additions": 46,
+   "data_other:rs_pieces_spawn_counts_additions": 13,
+   "loot_tables": 27,
+   "recipes": 35,
+   "data_other:structures": 7,
+   "data_other:unbreakables": 2,
+   "worldgen": 27,
+   "classes": 189,
+   "png_files": 1,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "minecraft",
+   "repurposed_structures",
+   "waystones"
+  ],
+  "namespaces_assets": [
+   "minecraft",
+   "waystones"
+  ],
+  "total_entries": 560,
+  "error": null
+ },
+ {
+  "file": "wraithon-forge1.20.1-1.1.11.jar",
+  "size": 31054582,
+  "modId": "wraithon",
+  "version": "1.1.11",
+  "displayName": "wraithon",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "\"wraithon\""
+   },
+   {
+    "id": "\"wraithon\""
+   },
+   {
+    "id": "wraithon"
+   },
+   {
+    "id": "wraithon"
+   }
+  ],
+  "counts": {
+   "assets_other": 3,
+   "assets_other:animmodels": 71,
+   "lang": 4,
+   "models": 6,
+   "particles": 2,
+   "sounds": 6,
+   "textures": 217,
+   "data_other": 3,
+   "tags": 3,
+   "dimensions": 2,
+   "data_other:dimension_type": 2,
+   "recipes": 2,
+   "worldgen": 5,
+   "classes": 52,
+   "mixin_json": 1
+  },
+  "namespaces_data": [
+   "forge",
+   "wraithon"
+  ],
+  "namespaces_assets": [
+   "wraithon"
+  ],
+  "total_entries": 778,
+  "error": null
+ },
+ {
+  "file": "xaerominimap-forge-1.20.1-25.3.13.jar",
+  "size": 2147217,
+  "modId": "xaerominimap",
+  "version": "25.3.13",
+  "displayName": "Xaero's Minimap",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "xaerominimap"
+   },
+   {
+    "id": "xaerominimap"
+   },
+   {
+    "id": "xaerominimap"
+   },
+   {
+    "id": "xaerominimap"
+   },
+   {
+    "id": "xaerobetterpvp"
+   }
+  ],
+  "counts": {
+   "mixin_json": 5,
+   "assets_other": 4,
+   "assets_other:gui": 3,
+   "lang": 56,
+   "assets_other:entity": 20,
+   "textures": 14,
+   "classes": 682
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "xaerobetterpvp",
+   "xaerominimap"
+  ],
+  "total_entries": 1020,
+  "error": null
+ },
+ {
+  "file": "xaeroworldmap-forge-1.20.1-1.40.16.jar",
+  "size": 1389566,
+  "modId": "xaeroworldmap",
+  "version": "1.40.16",
+  "displayName": "Xaero's World Map",
+  "license": null,
+  "mc": null,
+  "loader": "forge",
+  "deps": [
+   {
+    "id": "xaeroworldmap"
+   },
+   {
+    "id": "xaeroworldmap"
+   },
+   {
+    "id": "xaeroworldmap"
+   },
+   {
+    "id": "xaeroworldmap"
+   },
+   {
+    "id": "xaeroworldmap"
+   },
+   {
+    "id": "xaeroworldmap"
+   }
+  ],
+  "counts": {
+   "mixin_json": 3,
+   "assets_other": 4,
+   "assets_other:gui": 2,
+   "lang": 3,
+   "textures": 7,
+   "classes": 368
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "xaeroworldmap"
+  ],
+  "total_entries": 509,
+  "error": null
+ },
+ {
+  "file": "yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+  "size": 1105891,
+  "modId": "yet_another_config_lib_v3",
+  "version": "3.6.6+1.20.1-forge",
+  "displayName": "YetAnotherConfigLib",
+  "license": null,
+  "mc": null,
+  "loader": "neoforge",
+  "deps": [],
+  "counts": {
+   "assets_other": 2,
+   "lang": 24,
+   "textures": 9,
+   "classes": 344,
+   "png_files": 1,
+   "mixin_json": 2,
+   "access_transformer": 1
+  },
+  "namespaces_data": [],
+  "namespaces_assets": [
+   "yet_another_config_lib_v3"
+  ],
+  "total_entries": 434,
+  "error": null
+ }
+]
